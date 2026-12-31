@@ -1,0 +1,4 @@
+* text=auto
+reference/ccs-2.0.3/** -text
+*.dll binary
+*.zip binary

@@ -1,0 +1,15 @@
+{
+  "specialweapon.generic_designated_marksman_rifle_tier1": ["K-SAS Designated Marksman Rifle"],
+  "accessory.neuropentin_sr_tablets_drugs": ["Neuropentine SR-Tablets"],
+  "accessory.flashbang": ["Flashbang Grenade"],
+  "vehicle.chassis_pirate_truck": ["Pirate Truck (Modular)"],
+  "vehicle.chassis_atv": ["A-ATV (Modular)"],
+  "vehicle.chassis_carrier": ["Light Troop Carrier"],
+  "vehicle.chassis_ifv": ["Infantry Fighting Vehicle"],
+  "vehicle.captured_rogue_heavy_tank": ["Captured Heavy Tank"],
+  "vehicle.chassis_mbt_battle_tank": ["Battle Tank"],
+  "mod_weapon.medium.anti_tank_gun": ["AT-RGL (Vehicle)"],
+  "mod_weapon.light.anti_materiel_rifle": ["Anti-Materiel Rifle Crocodile (Vehicle)"],
+  "accessory.vehicle_cannister_shot": ["Vehicle Canister Shot"],
+  "accessory.vehicle_ammo_cases": ["Vehicle Ammo Case"]
+}

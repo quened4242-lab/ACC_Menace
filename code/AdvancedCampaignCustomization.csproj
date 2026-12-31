@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>CampaignCustomization</AssemblyName>
+    <RootNamespace>CampaignCustomization</RootNamespace>
+    <Version>0.1.0</Version>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <CodePage>65001</CodePage>
+    <Utf8Output>true</Utf8Output>
+    <PreferredUILang>en-US</PreferredUILang>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="FoundationSystem.cs" />
+    <Compile Include="src/**/*.cs" Exclude="src/**/*.Dev.cs" />
+    <Compile Include="src/Diagnostics/**/*.Dev.cs" Condition="'$(JiangyuDev)' == 'true'" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="src/Loadouts/Data/*.json" LogicalName="CampaignCustomization.%(Filename).json" />
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameAssembliesDir)/UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Il2CppSystem.Core">
+      <HintPath>$(GameAssembliesDir)/Il2CppSystem.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

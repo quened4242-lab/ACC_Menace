@@ -1,0 +1,14 @@
+.jiangyu/
+compiled/
+**/bin/
+**/obj/
+**/__pycache__/
+/CustomCampaignStart-2.0.3.zip
+/unity/Library/
+/unity/Temp/
+/unity/Logs/
+/unity/obj/
+/unity/UserSettings/
+/code/local.props
+/build/logs/
+/build/legacy-source-check/provided.dll

@@ -1,0 +1,1307 @@
+{
+  "items": [
+    {
+      "id": "accessory.ammo_armor_piercing",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.ammo_bag",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.ammo_hollow_points",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.ammo_match_ammo",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.ammo_rend_ammo",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.anti_tank_grenade_tier1_bundle_grenade",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.anti_tank_grenade_tier2",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.anti_tank_mines",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.ap_pistol",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.ap_pistol_nsf",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.armor_plates",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.benzofinil_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.binoculars",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.camouflage_kit",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.combat_drugs_s12_aphenedrin",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.crafted_advanced_armor_plates",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.crafted_plasma_grenade",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.crafted_thermal_vision",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.crafted_ward_resolve_device",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.disposable_rocket_flamethrower",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.disposable_rocket_launcher",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.emp_grenade",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.explosive_charge",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.falcon_recon_skybot",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.flashbang",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.frag_grenade_tier2",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.grenade_pistol",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.haemocetan_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.ifak_first_aid_kit",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.incendiary_grenade",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.magazine_pouches",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.morphidrin_patch_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.motion_scanner",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.nano_thermite_grenade",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.neuropentin_sr_tablets_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.nightvision_goggles",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.nitrophenyl_injector_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.pistol",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.protagon_pirate_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.scrap_bomb_frag_grenade_tier1",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.signal_jammer",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.smart_gun_link",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.smoke_grenade",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.target_designator",
+      "type": "AccessoryTemplate",
+      "category": "infantry_accessory",
+      "target": 100
+    },
+    {
+      "id": "accessory.travodin_stimulant_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.triloxin_injector_drugs",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.vehicle_adaptive_camouflage",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_additional_armor_plating",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_advanced_sensors",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_ammo_cases",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_ap_mine_launchers",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_booster_injection_system",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_cannister_shot",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_ceramic_plating",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_electromagnetic_armor",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_exploding_reactive_armor_era",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_heat_sink",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_night_vision_device",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_smoke_launchers",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_vmat_missile",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.vehicle_walker_jetpack",
+      "type": "AccessoryTemplate",
+      "category": "vehicle_accessory",
+      "target": 30
+    },
+    {
+      "id": "accessory.wardog_anti_tank_skybot",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "accessory.zbs_22_neurodrin_injector",
+      "type": "AccessoryTemplate",
+      "category": "limited_use_accessory",
+      "target": 500
+    },
+    {
+      "id": "armor.pirate_looted_MTAP",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_boarding_commando_armor_jetsuit",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_boarding_commando_armor_jetsuit_captain",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_2_soft_armor",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_3_intensity",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_3_operator",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_3_recce",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_3_rmc_mib",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_3_sapp",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_4_isapp",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_4_t1_rmc_lpps",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_4_t1_rmc_mtap",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_5_esapp",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_class_6_xsapp",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_fatigues",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_jaeger_fatigues",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_load_bearing_rig",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_looted_mib",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_outcast_rags_armor",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_pirate_scavenger_armor",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_pirate_tier2_veteran_scavenger_armor",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "armor.player_rogue_army_standard_SIPV",
+      "type": "ArmorTemplate",
+      "category": "armor",
+      "target": 100
+    },
+    {
+      "id": "commodity.aliens_trash_alien_eggs",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.aliens_trash_chitin_plates",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.aliens_trash_razor_claw",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.aliens_trash_xeno_glands",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.blazer_card_rare",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.blazer_cards_basic",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.civilian_supplies",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_advanced_alloys",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_alloys",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_bioprocessor",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_cybernetic_optics",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_electronics",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_fusion_power_cells",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_mutated_tissue",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_optics",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_power_core",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_processing_unit",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_volatile_reagents",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.construct_weapon_parts",
+      "type": "CommodityTemplate",
+      "category": "crafting_material",
+      "target": 1000
+    },
+    {
+      "id": "commodity.counterfeit_money",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.delicious_plants",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.fertilizer",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.high_value_salvage",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.lost_cargo",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.nutritious_plants",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.pirates_trash_large_trinkets",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.pirates_trash_looted_supplies",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.pirates_trash_small_trinkets",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.pirates_trash_stolen_trade_goods",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.rogue_army_trash_repair_tools",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.rogue_army_trash_weapon_parts",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.salvaged_parts",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.single_moonshine_crate",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.synthetic_drugs",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "commodity.valuable_minerals",
+      "type": "CommodityTemplate",
+      "category": "trade_goods",
+      "target": 1000
+    },
+    {
+      "id": "mod_weapon.heavy.cannon_long",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.heavy.cannon_short",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.heavy.mortar",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.heavy.twin_hmg",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.heavy.twin_minigun",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.anti_materiel_rifle",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.auto_grenade_launcher",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.chaingun",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.flamethrower",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.light_mg",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.medium_mg",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.light.plasma_rifle",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.anti_tank_gun",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.atgm_launcher",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.auto_laser",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.autocannon",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.heavy_flamer",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.heavy_mg",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.laser_lance",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.minigun",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.rocket_launcher",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.rocket_organ",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.scanner_ground_radar",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "mod_weapon.medium.swarm_airburst_launcher",
+      "type": "ModularVehicleWeaponTemplate",
+      "category": "vehicle_weapon",
+      "target": 30
+    },
+    {
+      "id": "specialweapon.airburst_grenade_launcher_XGr_20",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.anti_materiel_rifle_tier1",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.crafted_maal_he_rocket_launcher",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.crafted_ndl_stun_bomb_launcher",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.flamethrower",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.generic_designated_marksman_rifle_tier1",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.generic_designated_marksman_rifle_tier2",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.grenade_launcher_gr331",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.infantry_automatic_rifle_tier2",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.light_machinegun_tier1_m10E",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.light_machinegun_tier2_m320",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.light_machinegun_tier2_m320_SOC",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.light_mortar",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.medium_machinegun_tier1_cmg50",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.medium_machinegun_tier2_m80",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.mining_laser",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.pirate_emp_rifle",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.pirate_light_chaingun",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.plasma_rifle",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.rmc_rocket_launcher_tier2_L31",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.rocket_launcher_tier1_pal",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.rpg_launcher_tier_1",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.rpg_launcher_tier_2",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.sniper_rifle_sr41",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.sniper_rifle_tier1",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_anti_tank_gun_rgl",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_auto_grenade_launcher",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_autocannon",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_heavy_machinegun",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_laser_lance",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_medium_machinegun",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_medium_mortar_80mm",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_minigun",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "specialweapon.tripod_rocketlauncher_atgm",
+      "type": "WeaponTemplate",
+      "category": "infantry_special",
+      "target": 100
+    },
+    {
+      "id": "vehicle.captured_rogue_heavy_tank",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_atv",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_carrier",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_ifv",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_mbt_battle_tank",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_pirate_truck",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_walker_light",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "vehicle.chassis_walker_medium",
+      "type": "VehicleItemTemplate",
+      "category": "vehicle",
+      "target": 4
+    },
+    {
+      "id": "weapon.crafted_enhanced_electro_magnetic_assault_rifle",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762_ACC",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762_CSP",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762_SOCC",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_CQB",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_RANGE",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_SOF",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_grenade_launcher",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier2",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar_carbine",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar_marksman",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar_sup",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier2_hamer",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_carbine_tier1_spc",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_combat_shotgun_tier_1_cs185",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_heavy_assault_rifle_tier2_har",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_heavy_smg_tier2_kruger_hmp",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_pdw_tier1_scp",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_smg_tier1_ppp",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_smg_tier1_ppp_HiCap",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_smg_tier1_ppp_sof",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.generic_smg_tier2_griffin",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.laser_rifle",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.pirate_assault_rifle",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.pirate_corridor_sweeper",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.pirate_outcast_pipe_gun",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.pirate_pdw_tier_1",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    },
+    {
+      "id": "weapon.pirate_pdw_tier_1_captain",
+      "type": "WeaponTemplate",
+      "category": "infantry_weapon",
+      "target": 100
+    }
+  ],
+  "ociComponents": 50000
+}

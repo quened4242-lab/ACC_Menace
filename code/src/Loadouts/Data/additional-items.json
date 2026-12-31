@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "id": "armor.player_class_6_t1_rmc_bash", "type": "ArmorTemplate", "category": "armor", "target": 0 },
+    { "id": "armor.player_class_6_t2_rmc_bash_mk2", "type": "ArmorTemplate", "category": "armor", "target": 0 }
+  ],
+  "note": "Wiki-listed functional regular armor, model and skill references confirmed. Vanilla acquisition unconfirmed. Available to category/custom selection; target 0 preserves classic ASA preset. Original ASA audit is unchanged."
+}

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../../code/Directory.Build.props" />
+  <PropertyGroup>
+    <AssemblyName>StartWithEverything</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../reference/ccs-2.0.3/code/*.cs" Exclude="../../reference/ccs-2.0.3/code/*.Dev.cs" />
+    <Reference Include="UnityEngine.TextRenderingModule"><HintPath>$(GameAssembliesDir)/UnityEngine.TextRenderingModule.dll</HintPath><Private>false</Private></Reference>
+    <EmbeddedResource Include="../../reference/ccs-2.0.3/config/ccs-metadata.json" LogicalName="CustomCampaignStart.metadata.json" />
+    <EmbeddedResource Include="../../reference/ccs-2.0.3/config/wiki-aliases.json" LogicalName="CustomCampaignStart.wiki-aliases.json" />
+    <EmbeddedResource Include="../../reference/ccs-2.0.3/config/ccs-supplemental.json" LogicalName="CustomCampaignStart.supplemental.json" />
+    <EmbeddedResource Include="../../reference/ccs-2.0.3/config/catalog.json" LogicalName="AbundantStartingAssets.catalog.json" />
+  </ItemGroup>
+  <Import Project="../../code/Directory.Build.targets" />
+</Project>

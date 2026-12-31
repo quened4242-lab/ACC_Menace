@@ -1,0 +1,1312 @@
+{
+  "items": [
+    {
+      "id": "accessory.ammo_armor_piercing",
+      "name": "Armor Piercing Ammo",
+      "rarity": 30
+    },
+    {
+      "id": "accessory.ammo_bag",
+      "name": "Ammo Bag",
+      "rarity": 10
+    },
+    {
+      "id": "accessory.ammo_hollow_points",
+      "name": "Hollow Points",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.ammo_match_ammo",
+      "name": "Match Grade Ammo",
+      "rarity": 35
+    },
+    {
+      "id": "accessory.ammo_rend_ammo",
+      "name": "REND Ammo",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.anti_tank_grenade_tier1_bundle_grenade",
+      "name": "Bundle Grenade",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.anti_tank_grenade_tier2",
+      "name": "AT Grenade",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.anti_tank_mines",
+      "name": "Anti-Tank Mines",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.ap_pistol",
+      "name": "MK18MOD1 HPS",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.ap_pistol_nsf",
+      "name": "MK18MOD1 \"NSF\" HPS",
+      "rarity": 30
+    },
+    {
+      "id": "accessory.armor_plates",
+      "name": "Armor Plates",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.benzofinil_drugs",
+      "name": "Benzofinil Tablets",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.binoculars",
+      "name": "Binoculars",
+      "rarity": 10
+    },
+    {
+      "id": "accessory.camouflage_kit",
+      "name": "Camouflage Kit",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.combat_drugs_s12_aphenedrin",
+      "name": "S12 Aphenedrin \"Combat Drugs\"",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.crafted_advanced_armor_plates",
+      "name": "Advanced Armor Plates",
+      "rarity": 60
+    },
+    {
+      "id": "accessory.crafted_plasma_grenade",
+      "name": "XGR-P - Plasma Grenade",
+      "rarity": 60
+    },
+    {
+      "id": "accessory.crafted_thermal_vision",
+      "name": "Thermal Imaging Device",
+      "rarity": 60
+    },
+    {
+      "id": "accessory.crafted_ward_resolve_device",
+      "name": "WARD - Wearable Advanced Resolve Device",
+      "rarity": 60
+    },
+    {
+      "id": "accessory.disposable_rocket_flamethrower",
+      "name": "Disposable Rocket Flamethrower",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.disposable_rocket_launcher",
+      "name": "\"Wurfger\" Disposable AT-Launcher",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.emp_grenade",
+      "name": "EMP Grenade",
+      "rarity": 40
+    },
+    {
+      "id": "accessory.explosive_charge",
+      "name": "Explosive Charge",
+      "rarity": 10
+    },
+    {
+      "id": "accessory.falcon_recon_skybot",
+      "name": "\"Falcon\" Recon Skybot",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.flashbang",
+      "name": "Flashbang",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.frag_grenade_tier2",
+      "name": "Fragmentation Grenade",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.grenade_pistol",
+      "name": "Grenade Pistol",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.haemocetan_drugs",
+      "name": "Haemocetan",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.ifak_first_aid_kit",
+      "name": "Individual First Aid Kit",
+      "rarity": 5
+    },
+    {
+      "id": "accessory.incendiary_grenade",
+      "name": "Incendiary Grenade",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.magazine_pouches",
+      "name": "Magazine Pouches",
+      "rarity": 10
+    },
+    {
+      "id": "accessory.morphidrin_patch_drugs",
+      "name": "Morphidrin Patch",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.motion_scanner",
+      "name": "Motion Scanner",
+      "rarity": 30
+    },
+    {
+      "id": "accessory.nano_thermite_grenade",
+      "name": "Thermite Grenade",
+      "rarity": 35
+    },
+    {
+      "id": "accessory.neuropentin_sr_tablets_drugs",
+      "name": "Neuropentin SR-Tablets",
+      "rarity": 40
+    },
+    {
+      "id": "accessory.nightvision_goggles",
+      "name": "Night vision Goggles",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.nitrophenyl_injector_drugs",
+      "name": "Nitrophenyl Injector",
+      "rarity": 40
+    },
+    {
+      "id": "accessory.pistol",
+      "name": "P99A3",
+      "rarity": 5
+    },
+    {
+      "id": "accessory.protagon_pirate_drugs",
+      "name": "Protagon \"Pirate Speed\" - IR Tablets",
+      "rarity": 40
+    },
+    {
+      "id": "accessory.scrap_bomb_frag_grenade_tier1",
+      "name": "Scrap Bomb",
+      "rarity": 5
+    },
+    {
+      "id": "accessory.signal_jammer",
+      "name": "Signal Jammer",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.smart_gun_link",
+      "name": "Smart Gun Link",
+      "rarity": 60
+    },
+    {
+      "id": "accessory.smoke_grenade",
+      "name": "Smoke Grenade",
+      "rarity": 10
+    },
+    {
+      "id": "accessory.target_designator",
+      "name": "Target Designator",
+      "rarity": 35
+    },
+    {
+      "id": "accessory.travodin_stimulant_drugs",
+      "name": "Travodin Stimulant",
+      "rarity": 35
+    },
+    {
+      "id": "accessory.triloxin_injector_drugs",
+      "name": "Triloxin Injector",
+      "rarity": 40
+    },
+    {
+      "id": "accessory.vehicle_adaptive_camouflage",
+      "name": "Adaptive Camouflage Net",
+      "rarity": 30
+    },
+    {
+      "id": "accessory.vehicle_additional_armor_plating",
+      "name": "Additional Armor Plating",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.vehicle_advanced_sensors",
+      "name": "Advanced Sensors",
+      "rarity": 35
+    },
+    {
+      "id": "accessory.vehicle_ammo_cases",
+      "name": "Vehicle Ammo Cases",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.vehicle_ap_mine_launchers",
+      "name": "Anti Personnel Mine Launchers",
+      "rarity": 30
+    },
+    {
+      "id": "accessory.vehicle_booster_injection_system",
+      "name": "Booster Injection System",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.vehicle_cannister_shot",
+      "name": "Canister Shot",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.vehicle_ceramic_plating",
+      "name": "Ceramic Plating",
+      "rarity": 40
+    },
+    {
+      "id": "accessory.vehicle_electromagnetic_armor",
+      "name": "Electromagnetic Armor",
+      "rarity": 60
+    },
+    {
+      "id": "accessory.vehicle_exploding_reactive_armor_era",
+      "name": "Exploding Reactive Armor",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.vehicle_heat_sink",
+      "name": "Heat Sink",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.vehicle_night_vision_device",
+      "name": "Night Vision Device",
+      "rarity": 25
+    },
+    {
+      "id": "accessory.vehicle_smoke_launchers",
+      "name": "Smoke Launchers",
+      "rarity": 20
+    },
+    {
+      "id": "accessory.vehicle_vmat_missile",
+      "name": "VMAT Missile",
+      "rarity": 35
+    },
+    {
+      "id": "accessory.vehicle_walker_jetpack",
+      "name": "Walker Jet Pack",
+      "rarity": 30
+    },
+    {
+      "id": "accessory.wardog_anti_tank_skybot",
+      "name": "\"Wardog\" AT Skybot",
+      "rarity": 15
+    },
+    {
+      "id": "accessory.zbs_22_neurodrin_injector",
+      "name": "ZBs-22 Neurodin Injector",
+      "rarity": 40
+    },
+    {
+      "id": "armor.pirate_looted_MTAP",
+      "name": "Looted MTAP",
+      "rarity": 45
+    },
+    {
+      "id": "armor.player_boarding_commando_armor_jetsuit",
+      "name": "Boarding Commando Jetsuit",
+      "rarity": 35
+    },
+    {
+      "id": "armor.player_boarding_commando_armor_jetsuit_captain",
+      "name": "Captain's Jetsuit",
+      "rarity": 45
+    },
+    {
+      "id": "armor.player_class_2_soft_armor",
+      "name": "Soft Armor",
+      "rarity": 10
+    },
+    {
+      "id": "armor.player_class_3_intensity",
+      "name": "SAPP High Intensity Setup",
+      "rarity": 35
+    },
+    {
+      "id": "armor.player_class_3_operator",
+      "name": "SAPP Operator",
+      "rarity": 35
+    },
+    {
+      "id": "armor.player_class_3_recce",
+      "name": "SAPP Recce",
+      "rarity": 35
+    },
+    {
+      "id": "armor.player_class_3_rmc_mib",
+      "name": "Marine Infantry Body Armor",
+      "rarity": 35
+    },
+    {
+      "id": "armor.player_class_3_sapp",
+      "name": "Small Arms Protective Plating",
+      "rarity": 20
+    },
+    {
+      "id": "armor.player_class_4_isapp",
+      "name": "Improved Small Arms Protective Plating",
+      "rarity": 30
+    },
+    {
+      "id": "armor.player_class_4_t1_rmc_lpps",
+      "name": "Low Profile Protective Suit",
+      "rarity": 60
+    },
+    {
+      "id": "armor.player_class_4_t1_rmc_mtap",
+      "name": "TCR Marine Tactical Armored Platesuit",
+      "rarity": 60
+    },
+    {
+      "id": "armor.player_class_5_esapp",
+      "name": "Enhanced Small Arms Protective Plating",
+      "rarity": 40
+    },
+    {
+      "id": "armor.player_class_6_xsapp",
+      "name": "Extreme Small Arms Protective Plating",
+      "rarity": 50
+    },
+    {
+      "id": "armor.player_fatigues",
+      "name": "RMC Fatigues",
+      "rarity": 0
+    },
+    {
+      "id": "armor.player_jaeger_fatigues",
+      "name": "Jaeger Fatigues",
+      "rarity": 30
+    },
+    {
+      "id": "armor.player_load_bearing_rig",
+      "name": "Load Bearing Rig",
+      "rarity": 10
+    },
+    {
+      "id": "armor.player_looted_mib",
+      "name": "Looted MIB",
+      "rarity": 30
+    },
+    {
+      "id": "armor.player_outcast_rags_armor",
+      "name": "Outcast Rags",
+      "rarity": 10
+    },
+    {
+      "id": "armor.player_pirate_scavenger_armor",
+      "name": "Scavenger Suit",
+      "rarity": 10
+    },
+    {
+      "id": "armor.player_pirate_tier2_veteran_scavenger_armor",
+      "name": "Veteran Scavenger Suit",
+      "rarity": 15
+    },
+    {
+      "id": "armor.player_rogue_army_standard_SIPV",
+      "name": "SIPV Standard Protective Vest",
+      "rarity": 10
+    },
+    {
+      "id": "commodity.aliens_trash_alien_eggs",
+      "name": "Alien Eggs",
+      "rarity": 35
+    },
+    {
+      "id": "commodity.aliens_trash_chitin_plates",
+      "name": "Chitin Plates",
+      "rarity": 20
+    },
+    {
+      "id": "commodity.aliens_trash_razor_claw",
+      "name": "Razor Claw",
+      "rarity": 25
+    },
+    {
+      "id": "commodity.aliens_trash_xeno_glands",
+      "name": "Xeno Glands",
+      "rarity": 10
+    },
+    {
+      "id": "commodity.blazer_card_rare",
+      "name": "Rare Blazar Card",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.blazer_cards_basic",
+      "name": "Basic Blazar Cards",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.civilian_supplies",
+      "name": "Civilian Supplies",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.construct_advanced_alloys",
+      "name": "Advanced Alloys",
+      "rarity": 25
+    },
+    {
+      "id": "commodity.construct_alloys",
+      "name": "Construct Alloys",
+      "rarity": 20
+    },
+    {
+      "id": "commodity.construct_bioprocessor",
+      "name": "Bioprocessor",
+      "rarity": 60
+    },
+    {
+      "id": "commodity.construct_cybernetic_optics",
+      "name": "Cybernetic Optics",
+      "rarity": 31
+    },
+    {
+      "id": "commodity.construct_electronics",
+      "name": "Construct Electronics",
+      "rarity": 50
+    },
+    {
+      "id": "commodity.construct_fusion_power_cells",
+      "name": "Fusion Power Cells",
+      "rarity": 50
+    },
+    {
+      "id": "commodity.construct_mutated_tissue",
+      "name": "Mutated Tissue",
+      "rarity": 35
+    },
+    {
+      "id": "commodity.construct_optics",
+      "name": "Construct Optics",
+      "rarity": 35
+    },
+    {
+      "id": "commodity.construct_power_core",
+      "name": "Construct Power Core",
+      "rarity": 65
+    },
+    {
+      "id": "commodity.construct_processing_unit",
+      "name": "Construct Processing Unit",
+      "rarity": 80
+    },
+    {
+      "id": "commodity.construct_volatile_reagents",
+      "name": "Volatile Reagents",
+      "rarity": 30
+    },
+    {
+      "id": "commodity.construct_weapon_parts",
+      "name": "Construct Weapon Parts",
+      "rarity": 20
+    },
+    {
+      "id": "commodity.counterfeit_money",
+      "name": "Counterfeit Money",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.delicious_plants",
+      "name": "Delicious Plants",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.fertilizer",
+      "name": "Fertilizer",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.high_value_salvage",
+      "name": "High Value Salvage",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.lost_cargo",
+      "name": "Lost Cargo",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.nutritious_plants",
+      "name": "Nutritious Plants",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.pirates_trash_large_trinkets",
+      "name": "Large Trinkets",
+      "rarity": 25
+    },
+    {
+      "id": "commodity.pirates_trash_looted_supplies",
+      "name": "Looted Supplies",
+      "rarity": 20
+    },
+    {
+      "id": "commodity.pirates_trash_small_trinkets",
+      "name": "Small Trinkets",
+      "rarity": 10
+    },
+    {
+      "id": "commodity.pirates_trash_stolen_trade_goods",
+      "name": "Stolen Trade Goods",
+      "rarity": 35
+    },
+    {
+      "id": "commodity.rogue_army_trash_repair_tools",
+      "name": "Repair Tools",
+      "rarity": 20
+    },
+    {
+      "id": "commodity.rogue_army_trash_weapon_parts",
+      "name": "Weapon Parts",
+      "rarity": 10
+    },
+    {
+      "id": "commodity.salvaged_parts",
+      "name": "Salvaged Parts",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.single_moonshine_crate",
+      "name": "Moonshine Crate",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.synthetic_drugs",
+      "name": "Synthetic Drugs",
+      "rarity": 0
+    },
+    {
+      "id": "commodity.valuable_minerals",
+      "name": "Valuable Minerals",
+      "rarity": 0
+    },
+    {
+      "id": "mod_weapon.heavy.cannon_long",
+      "name": "Long Barreled Tank Gun",
+      "rarity": 40
+    },
+    {
+      "id": "mod_weapon.heavy.cannon_short",
+      "name": "Short Barreled Tank Gun",
+      "rarity": 30
+    },
+    {
+      "id": "mod_weapon.heavy.mortar",
+      "name": "120mm Mortar",
+      "rarity": 50
+    },
+    {
+      "id": "mod_weapon.heavy.twin_hmg",
+      "name": "Twin M6 Heavy Machinegun",
+      "rarity": 50
+    },
+    {
+      "id": "mod_weapon.heavy.twin_minigun",
+      "name": "Twin Griffin Dynamics Rotary Barrel Machinegun",
+      "rarity": 55
+    },
+    {
+      "id": "mod_weapon.light.anti_materiel_rifle",
+      "name": "Anti-Materiel Rifle \"Crocodile\"",
+      "rarity": 35
+    },
+    {
+      "id": "mod_weapon.light.auto_grenade_launcher",
+      "name": "K-GMW Auto Grenade Launcher",
+      "rarity": 30
+    },
+    {
+      "id": "mod_weapon.light.chaingun",
+      "name": "Mounted Chaingun",
+      "rarity": 20
+    },
+    {
+      "id": "mod_weapon.light.flamethrower",
+      "name": "Flamethrower",
+      "rarity": 20
+    },
+    {
+      "id": "mod_weapon.light.light_mg",
+      "name": "M10E ESAW",
+      "rarity": 10
+    },
+    {
+      "id": "mod_weapon.light.medium_mg",
+      "name": "CMG50 MMG",
+      "rarity": 15
+    },
+    {
+      "id": "mod_weapon.light.plasma_rifle",
+      "name": "E4A2 ELSA Plasma Rifle",
+      "rarity": 50
+    },
+    {
+      "id": "mod_weapon.medium.anti_tank_gun",
+      "name": "AT-RGL",
+      "rarity": 20
+    },
+    {
+      "id": "mod_weapon.medium.atgm_launcher",
+      "name": "ATGM Launcher",
+      "rarity": 40
+    },
+    {
+      "id": "mod_weapon.medium.auto_laser",
+      "name": "Auto-Laser",
+      "rarity": 15
+    },
+    {
+      "id": "mod_weapon.medium.autocannon",
+      "name": "MK20A3 BC Autocannon",
+      "rarity": 20
+    },
+    {
+      "id": "mod_weapon.medium.heavy_flamer",
+      "name": "Heavy Flamethrower",
+      "rarity": 25
+    },
+    {
+      "id": "mod_weapon.medium.heavy_mg",
+      "name": "M6 CMG",
+      "rarity": 15
+    },
+    {
+      "id": "mod_weapon.medium.laser_lance",
+      "name": "Laser Lance",
+      "rarity": 40
+    },
+    {
+      "id": "mod_weapon.medium.minigun",
+      "name": "Griffin Dynamics Rotary Barrel Machinegun",
+      "rarity": 35
+    },
+    {
+      "id": "mod_weapon.medium.rocket_launcher",
+      "name": "Rocket Launcher",
+      "rarity": 15
+    },
+    {
+      "id": "mod_weapon.medium.rocket_organ",
+      "name": "Rocket Organ",
+      "rarity": 20
+    },
+    {
+      "id": "mod_weapon.medium.scanner_ground_radar",
+      "name": "Ground Radar",
+      "rarity": 30
+    },
+    {
+      "id": "mod_weapon.medium.swarm_airburst_launcher",
+      "name": "Swarm Airburst Launcher",
+      "rarity": 35
+    },
+    {
+      "id": "specialweapon.airburst_grenade_launcher_XGr_20",
+      "name": "XGr-20 CDTE",
+      "rarity": 30
+    },
+    {
+      "id": "specialweapon.anti_materiel_rifle_tier1",
+      "name": "Anti-Materiel Rifle \"Crocodile\"",
+      "rarity": 35
+    },
+    {
+      "id": "specialweapon.crafted_maal_he_rocket_launcher",
+      "name": "MOD-C MAAL HE-Rocket Launcher",
+      "rarity": 60
+    },
+    {
+      "id": "specialweapon.crafted_ndl_stun_bomb_launcher",
+      "name": "NDL - Stun Bomb Launcher",
+      "rarity": 60
+    },
+    {
+      "id": "specialweapon.flamethrower",
+      "name": "Flamethrower",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.generic_designated_marksman_rifle_tier1",
+      "name": "K-SAS DMR",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.generic_designated_marksman_rifle_tier2",
+      "name": "HM MK7MOD1 - SDMR",
+      "rarity": 45
+    },
+    {
+      "id": "specialweapon.grenade_launcher_gr331",
+      "name": "Gr331 ESG - Grenade Launcher",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.infantry_automatic_rifle_tier2",
+      "name": "IAR",
+      "rarity": 45
+    },
+    {
+      "id": "specialweapon.light_machinegun_tier1_m10E",
+      "name": "M10E ESAW",
+      "rarity": 15
+    },
+    {
+      "id": "specialweapon.light_machinegun_tier2_m320",
+      "name": "M320 SSW",
+      "rarity": 45
+    },
+    {
+      "id": "specialweapon.light_machinegun_tier2_m320_SOC",
+      "name": "M320 SSW SOC",
+      "rarity": 55
+    },
+    {
+      "id": "specialweapon.light_mortar",
+      "name": "U60A1 HWCM",
+      "rarity": 28
+    },
+    {
+      "id": "specialweapon.medium_machinegun_tier1_cmg50",
+      "name": "CMG50",
+      "rarity": 15
+    },
+    {
+      "id": "specialweapon.medium_machinegun_tier2_m80",
+      "name": "M80 EGPM",
+      "rarity": 45
+    },
+    {
+      "id": "specialweapon.mining_laser",
+      "name": "Mining Laser",
+      "rarity": 10
+    },
+    {
+      "id": "specialweapon.pirate_emp_rifle",
+      "name": "EMP Rifle",
+      "rarity": 40
+    },
+    {
+      "id": "specialweapon.pirate_light_chaingun",
+      "name": "Light Chaingun",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.plasma_rifle",
+      "name": "E4A2 ELSA",
+      "rarity": 55
+    },
+    {
+      "id": "specialweapon.rmc_rocket_launcher_tier2_L31",
+      "name": "L31 MAAL",
+      "rarity": 55
+    },
+    {
+      "id": "specialweapon.rocket_launcher_tier1_pal",
+      "name": "L100 - PAL",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.rpg_launcher_tier_1",
+      "name": "Workshopped RPG",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.rpg_launcher_tier_2",
+      "name": "IMX SA-RPG 2",
+      "rarity": 45
+    },
+    {
+      "id": "specialweapon.sniper_rifle_sr41",
+      "name": "SR41 KASS",
+      "rarity": 45
+    },
+    {
+      "id": "specialweapon.sniper_rifle_tier1",
+      "name": "SR31 - HM SPR",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.tripod_anti_tank_gun_rgl",
+      "name": "AT-RGL",
+      "rarity": 25
+    },
+    {
+      "id": "specialweapon.tripod_auto_grenade_launcher",
+      "name": "MK9MOD2 K-GMW",
+      "rarity": 30
+    },
+    {
+      "id": "specialweapon.tripod_autocannon",
+      "name": "Tripod MK20A3",
+      "rarity": 30
+    },
+    {
+      "id": "specialweapon.tripod_heavy_machinegun",
+      "name": "Tripod M6 CMG",
+      "rarity": 25
+    },
+    {
+      "id": "specialweapon.tripod_laser_lance",
+      "name": "Tripod Laser Lance",
+      "rarity": 30
+    },
+    {
+      "id": "specialweapon.tripod_medium_machinegun",
+      "name": "Tripod CMG50",
+      "rarity": 20
+    },
+    {
+      "id": "specialweapon.tripod_medium_mortar_80mm",
+      "name": "Kingpost M8",
+      "rarity": 25
+    },
+    {
+      "id": "specialweapon.tripod_minigun",
+      "name": "Tripod Griffin Minigun",
+      "rarity": 35
+    },
+    {
+      "id": "specialweapon.tripod_rocketlauncher_atgm",
+      "name": "Zayntech ASGM 2",
+      "rarity": 40
+    },
+    {
+      "id": "vehicle.captured_rogue_heavy_tank",
+      "name": "C-VEH Heavy Tank",
+      "rarity": 50
+    },
+    {
+      "id": "vehicle.chassis_atv",
+      "name": "ATV Chassis",
+      "rarity": 30
+    },
+    {
+      "id": "vehicle.chassis_carrier",
+      "name": "Generic Carrier Chassis",
+      "rarity": 20
+    },
+    {
+      "id": "vehicle.chassis_ifv",
+      "name": "IFV Chassis",
+      "rarity": 50
+    },
+    {
+      "id": "vehicle.chassis_mbt_battle_tank",
+      "name": "Battle Tank Chassis",
+      "rarity": 50
+    },
+    {
+      "id": "vehicle.chassis_pirate_truck",
+      "name": "Light Truck Chassis",
+      "rarity": 20
+    },
+    {
+      "id": "vehicle.chassis_walker_light",
+      "name": "Light Walker",
+      "rarity": 25
+    },
+    {
+      "id": "vehicle.chassis_walker_medium",
+      "name": "Medium Walker",
+      "rarity": 50
+    },
+    {
+      "id": "weapon.crafted_enhanced_electro_magnetic_assault_rifle",
+      "name": "Enhanced EM Assault Rifle",
+      "rarity": 60
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762",
+      "name": "R14A2 ARC",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762_ACC",
+      "name": "R14A2 ARC \"Range\"",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762_CSP",
+      "name": "R14A2 ARC \"CSP\"",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_ARC_762_SOCC",
+      "name": "R14A2 ARC \"SOCC\"",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac",
+      "name": "R10A6 K-PAC",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_CQB",
+      "name": "R10A6 \"CQB\" K-PAC",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_RANGE",
+      "name": "R10A6 \"RANGE\" K-PAC",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_SOF",
+      "name": "R10A6 \"SOF\" K-PAC",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier1_kpac_grenade_launcher",
+      "name": "R10A6 K-PAC with Launcher",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_assault_rifle_tier2",
+      "name": "R228A1 MRS",
+      "rarity": 45
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar",
+      "name": "BR3A3 Kr-BaR \"Crowbar\"",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar_carbine",
+      "name": "BR3A3 Kr-BaR MOD2 Carbine",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar_marksman",
+      "name": "BR3A3 Kr-BaR MOD1",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier1_crowbar_sup",
+      "name": "BR3A3 Kr-BaR MOD3 Suppressed",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_battle_rifle_tier2_hamer",
+      "name": "BR6A1 HaMER",
+      "rarity": 45
+    },
+    {
+      "id": "weapon.generic_carbine_tier1_spc",
+      "name": "C1A2 SPC",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.generic_combat_shotgun_tier_1_cs185",
+      "name": "Stoneclad CS185",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.generic_heavy_assault_rifle_tier2_har",
+      "name": "MK22MOD1",
+      "rarity": 55
+    },
+    {
+      "id": "weapon.generic_heavy_smg_tier2_kruger_hmp",
+      "name": "Kruger CTMP 45",
+      "rarity": 45
+    },
+    {
+      "id": "weapon.generic_pdw_tier1_scp",
+      "name": "MK46MOD2 SPC",
+      "rarity": 20
+    },
+    {
+      "id": "weapon.generic_smg_tier1_ppp",
+      "name": "MP3A9  PPP",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.generic_smg_tier1_ppp_HiCap",
+      "name": "MP3A9  PPP \"Hi-Cap\"",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_smg_tier1_ppp_sof",
+      "name": "MP3A9  \"SOF\" PPP",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.generic_smg_tier2_griffin",
+      "name": "Griffin MK1MOD1",
+      "rarity": 45
+    },
+    {
+      "id": "weapon.laser_rifle",
+      "name": "XL1A14",
+      "rarity": 35
+    },
+    {
+      "id": "weapon.pirate_assault_rifle",
+      "name": "Pirate Assault Rifle",
+      "rarity": 0
+    },
+    {
+      "id": "weapon.pirate_corridor_sweeper",
+      "name": "Corridor Sweeper",
+      "rarity": 0
+    },
+    {
+      "id": "weapon.pirate_outcast_pipe_gun",
+      "name": "Pirate Pipe Gun",
+      "rarity": 10
+    },
+    {
+      "id": "weapon.pirate_pdw_tier_1",
+      "name": "Pirate looted PDW",
+      "rarity": 40
+    },
+    {
+      "id": "weapon.pirate_pdw_tier_1_captain",
+      "name": "Captain's PDW",
+      "rarity": 60
+    },
+    {
+      "id": "armor.player_class_6_t1_rmc_bash",
+      "name": "TCR Navy Breaching Armor Suit - Heavy",
+      "rarity": 65
+    },
+    {
+      "id": "armor.player_class_6_t2_rmc_bash_mk2",
+      "name": "TCR Navy Breaching Armor Suit - Heavy MK02",
+      "rarity": 80
+    }
+  ],
+  "leaders": [
+    {
+      "id": "pilot.achilleas",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "achilleas_speaker",
+      "evidence": [
+        "dossier.pilot:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "pilot.bog",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "bog",
+      "evidence": [
+        "dossier.pilot:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "pilot.exconde",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "exconde",
+      "evidence": [
+        "dossier.pilot:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "pilot.fleetwood",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "fleetwood",
+      "evidence": [
+        "dossier.pilot:m_Structure.m_UnlockedLeaders",
+        "2026-12-04: Dossier.Redeem -> Roster.AddHirableLeader -> UnitLeaderTemplate.IsValid; no ContentVisibility gate; native loader retains these IDs. Initial perk event handlers and actor/inventory references confirmed. See content-visibility-native.txt, leader-add-native.txt and recheck-perk.*.json."
+      ],
+      "allowFutureContent": true
+    },
+    {
+      "id": "pilot.ivey",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "ivey",
+      "evidence": [
+        "dossier.pilot:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "pilot.murdock",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "murdock",
+      "evidence": [
+        "ce.event_story_honorguard_mock:Effects[0].Leaders[0]"
+      ]
+    },
+    {
+      "id": "pilot.rewa",
+      "actor": "Vehicle",
+      "cost": 20,
+      "speaker": "rewa",
+      "evidence": [
+        "dossier.pilot:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.carda",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "carda",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.corlain",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "corlain",
+      "evidence": [
+        "ce.event_story_honorguard_dice:Effects[0].Leaders[0]"
+      ]
+    },
+    {
+      "id": "squad_leader.darby",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "darby",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.greifinger",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "greifinger",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.kubra",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "kubra",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders",
+        "2026-12-04: Dossier.Redeem -> Roster.AddHirableLeader -> UnitLeaderTemplate.IsValid; no ContentVisibility gate; native loader retains these IDs. Initial perk event handlers and actor/inventory references confirmed. See content-visibility-native.txt, leader-add-native.txt and recheck-perk.*.json."
+      ],
+      "allowFutureContent": true
+    },
+    {
+      "id": "squad_leader.lim",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "lim",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.pike",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "pike",
+      "evidence": [
+        "emotion_pike_cheer_up:Effects[0].Leader",
+        "emotion_pike_cheer_up:Effects[1].Receiver",
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.sachin",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "sachin",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.sy",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "sy",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.tech",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "tech",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders",
+        "strategy_config:m_Structure.InitialPickableUnitLeaders",
+        "strategy_config_mw_test:m_Structure.InitialPickableUnitLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.vamplew",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "vamplew",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.weiwu",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "weiwu",
+      "evidence": [
+        "ce.event_story_honorguard_backbone:Effects[0].Leaders[0]"
+      ]
+    },
+    {
+      "id": "squad_leader.wetteroth",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "wetteroth",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders"
+      ]
+    },
+    {
+      "id": "squad_leader.yaz",
+      "actor": "Infantry",
+      "cost": 20,
+      "speaker": "yaz",
+      "evidence": [
+        "dossier.squad_leader:m_Structure.m_UnlockedLeaders"
+      ]
+    }
+  ]
+}

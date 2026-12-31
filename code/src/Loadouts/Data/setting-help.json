@@ -1,0 +1,1630 @@
+{
+  "Native": {
+    "HardcoreEnemiesToggle": {
+      "Ko": "새 캠페인의 적에게 게임의 하드코어 적 규칙을 적용합니다.",
+      "En": "Enables the game's hardcore enemy rules for the new campaign."
+    },
+    "PlayerSupplyPointsSlider": {
+      "Ko": "임무에 병력과 장비를 배치할 때 쓸 수 있는 보급 예산의 배율입니다.",
+      "En": "Scales the supply budget available to deploy personnel and equipment on missions."
+    },
+    "EnemySupplyPointsSlider": {
+      "Ko": "임무에서 적 부대를 편성하는 데 쓸 수 있는 점수의 배율입니다.",
+      "En": "Scales the points available to build the enemy force for a mission."
+    },
+    "EnemyActivityAmountDropdown": {
+      "Ko": "작전에서 생성될 적 활동의 수를 정합니다. 선택한 단계와 작전 기간에 따라 활동 수 범위가 달라집니다.",
+      "En": "Selects the enemy activity tier. The tier and operation duration determine the range of activity counts."
+    },
+    "DemotionRefundSlider": {
+      "Ko": "분대장을 강등할 때 돌려받는 진급 포인트의 비율입니다.",
+      "En": "Percentage of promotion points returned when a leader is demoted."
+    },
+    "OciRefundSlider": {
+      "Ko": "함선 업그레이드 비용을 환급할 때 돌려받는 OCI 부품의 비율입니다.",
+      "En": "Percentage of OCI components returned when ship upgrade costs are refunded."
+    },
+    "BlackMarketResaleSlider": {
+      "Ko": "암시장에 보유 장비를 팔 때 받는 거래 가치를 조정합니다.",
+      "En": "Adjusts the trade value received for selling your equipment on the black market."
+    },
+    "LootDropChanceBonusSlider": {
+      "Ko": "전투 전리품의 획득 확률에 보너스를 더합니다.",
+      "En": "Adds a bonus to the chance of receiving loot from combat."
+    },
+    "MinLootPctSlider": {
+      "Ko": "전투가 끝난 뒤 전리품 계산에 적용하는 최소 비율입니다.",
+      "En": "Sets the minimum percentage used when calculating post-battle loot."
+    },
+    "BlackMarketHeadstartToggle": {
+      "Ko": "새 캠페인에 암시장에서 팔 수 있는 시작 거래 물품을 추가합니다.",
+      "En": "Adds trade goods to your starting inventory that can be sold on the black market."
+    },
+    "RestockBlackMarketAfterMissionsToggle": {
+      "Ko": "임무가 끝나면 암시장 재고를 갱신합니다.",
+      "En": "Restocks the black market after missions."
+    },
+    "CheapBlackMarketRestockToggle": {
+      "Ko": "암시장 재고를 새로 들여오는 비용을 낮춥니다.",
+      "En": "Reduces the cost of restocking the black market."
+    },
+    "InitialAuthoritySlider": {
+      "Ko": "새 캠페인에서 분대장 고용 등에 사용할 시작 지휘력입니다.",
+      "En": "Starting authority available for expenses such as hiring leaders."
+    },
+    "BaseMaxAuthoritySlider": {
+      "Ko": "고용한 분대장과 활성 효과의 보정을 적용하기 전 최대 지휘력입니다.",
+      "En": "Maximum authority before adjustments for hired leaders and active effects."
+    },
+    "InitialSquaddiesSlider": {
+      "Ko": "새 캠페인의 병력 명단에 배정할 시작 분대원 수입니다.",
+      "En": "Number of squaddies assigned to the starting roster."
+    },
+    "InitialMaxSquaddiesSlider": {
+      "Ko": "새 캠페인에서 수용할 수 있는 기본 분대원 수입니다.",
+      "En": "Starting capacity of the squaddie roster."
+    },
+    "InitialPromotionPointsSlider": {
+      "Ko": "캠페인 시작 시 분대장을 진급시키는 데 쓸 수 있는 포인트입니다.",
+      "En": "Promotion points available for advancing leaders at campaign start."
+    },
+    "InitialOciPointsSlider": {
+      "Ko": "캠페인 시작 시 함선 업그레이드에 쓸 수 있는 OCI 부품 수입니다.",
+      "En": "OCI components available for ship upgrades at campaign start."
+    },
+    "InitialLeadersSlider": {
+      "Ko": "새 캠페인에서 시작 후보 중 몇 명의 분대장을 선택할지 정합니다.",
+      "En": "Number of leaders to pick from the starting candidates."
+    },
+    "LargerMagazinesToggle": {
+      "Ko": "게임의 탄창 확대 규칙을 적용해 재장전 전 사용할 수 있는 탄약량을 늘립니다.",
+      "En": "Enables the game's larger magazines, increasing the ammunition available before reloading."
+    },
+    "NoExhaustionToggle": {
+      "Ko": "분대장에게 피로와 탈진 규칙을 적용하지 않습니다.",
+      "En": "Disables leader weariness and exhaustion."
+    },
+    "CheaperArmorsToggle": {
+      "Ko": "보병 장갑 배치 비용을 50%로 줄입니다.",
+      "En": "Halves the cost of deploying infantry armor."
+    },
+    "GuaranteedLeaderGrowthToggle": {
+      "Ko": "분대장의 성장 판정이 항상 성공합니다. 따라서 성장 성공을 보장하는 \"새로운 재주\" 특전의 이점이 사라집니다.",
+      "En": "Leader growth rolls always succeed, removing the benefit of the New Tricks perk."
+    },
+    "SquaddieRescueDropdown": {
+      "Ko": "전투 후 분대원 구출 방식을 선택합니다. 기본 구출 규칙, 전원 구출, 구출 없음 중 하나를 적용합니다.",
+      "En": "Selects normal squaddie rescue rules, rescue all, or rescue none after combat."
+    },
+    "UnlimitedLootableEnemiesToggle": {
+      "Ko": "전리품을 얻을 수 있는 적의 수 제한을 해제합니다.",
+      "En": "Removes the limit on how many enemies can yield loot."
+    }
+  },
+  "Notes": {
+    "AiAction": {
+      "Ko": "AI가 이 행동에 양수 점수를 매겼을 때만 조정합니다. 점수가 높을수록 다른 후보보다 선호합니다. 실행할 수 없는 행동을 허용하지는 않습니다.",
+      "En": "Adjusts this action only when the AI gives it a positive score. A higher score favors it over other candidates. An unavailable action stays unavailable."
+    },
+    "VisionRule": {
+      "Ko": "유닛이 볼 수 있는 거리입니다. 조정한 시야는 최소 1타일입니다. 은폐력과 탐지력은 따로 계산합니다.",
+      "En": "How far a unit can see. The adjusted distance has a minimum of one tile. Concealment and detection are separate."
+    },
+    "RankPromotionCost": {
+      "Ko": "해당 계급의 기본 비용입니다. 분대장과 캠페인 보정을 거쳐 게임이 반올림합니다. 최종 비용을 지정하면 그 값이 우선합니다.",
+      "En": "Base cost for this rank. The game applies leader and campaign modifiers before rounding. A final Set override takes priority."
+    },
+    "ObjectiveReward": {
+      "Ko": "목표 조건에 따른 보정 후의 진급 포인트입니다. 이후 임무 보상 배율에 따라 지급량이 달라질 수 있습니다. 보정 전 수치는 고급 데이터 → 전략 기본 규칙에서 정합니다.",
+      "En": "Applies after conditional objective bonuses. Mission reward multipliers can still change the payout. Edit the base amount under Advanced data → Strategy."
+    },
+    "ObjectiveBaseReward": {
+      "Ko": "조건별 보정을 적용하기 전의 목표 유형별 기본 진급 보상입니다. 해당 목표의 진급 보상을 지정하면 이 단계의 결과를 대체합니다.",
+      "En": "Base promotion points for this objective type, before conditional modifiers. Set on the corresponding objective reward replaces the result of that step."
+    },
+    "OperationFactor": {
+      "Ko": "작전에서 {0}에 곱하는 계수입니다. 지정 1은 보정 없음, 지정 0.5는 기본량의 절반입니다.",
+      "En": "Operation factor for {0}. Set 1 applies no bonus or penalty. Set 0.5 halves the base amount."
+    },
+    "ActivityRange": {
+      "Ko": "이 작전 기간과 활동 단계에 쓰는 추첨 범위입니다. 적·난이도에서 수를 지정하거나 범위를 직접 입력하면 그 설정이 우선합니다.",
+      "En": "Sets one end of the activity roll for this duration and tier. A fixed count or explicit range in Enemy difficulty replaces these bounds."
+    },
+    "ArmorDurabilityDropoff": {
+      "Ko": "거리가 늘어날 때 장갑 내구도 피해량이 감소하는 정도에 곱합니다. 기본 장갑 내구도 피해량 배율은 별도입니다.",
+      "En": "Scales how armor durability damage falls off with distance. Base durability damage has a separate factor."
+    },
+    "Dropoff": {
+      "Ko": "사거리가 길어질 때 이 무기의 {0} 감소에 적용됩니다.",
+      "En": "Controls how {0} falls off with distance for this weapon."
+    },
+    "RecordMultiplier": {
+      "Ko": "이 항목의 {0}에 곱합니다. 지정 1은 보정 없음, 지정 2는 기본량의 두 배입니다.",
+      "En": "Scales {0} for this record. Set 1 gives a neutral factor and Set 2 doubles the base amount."
+    },
+    "RecordValue": {
+      "Ko": "지정은 이 항목의 원본 수치를 바꿉니다. 가산은 게임이 이 수치를 사용하기 전에 원본에 더합니다.",
+      "En": "Set replaces this record’s base value. Add adjusts it before the game uses the record."
+    },
+    "AiDeploymentConcealment": {
+      "Ko": "AI가 배치 위치를 고를 때 은폐력을 평가하는 비중입니다. 실제 은폐력 수치는 그대로입니다.",
+      "En": "Weights concealment when the AI evaluates deployment positions. It leaves actual concealment unchanged."
+    },
+    "AiThreat": {
+      "Ko": "AI가 위치와 대상의 위험도를 비교할 때 이 위협을 반영합니다. 공격의 실제 위력은 바뀌지 않습니다.",
+      "En": "Contribution of {0} to the AI threat estimate. Affects perceived danger without changing actual attack power."
+    },
+    "AiFromTile": {
+      "Ko": "AI가 이 행동을 수행할 위치를 비교할 때 출발 타일의 평가를 반영합니다.",
+      "En": "Weights the tile used to perform this action when the AI compares positions."
+    },
+    "AiBaseScore": {
+      "Ko": "AI가 이 행동을 평가할 때 출발점으로 쓰는 점수입니다. 이후 보정에 따라 우선순위가 달라질 수 있습니다.",
+      "En": "Starting score used to evaluate this action. Later adjustments can change its priority."
+    },
+    "AiScoreMultiplier": {
+      "Ko": "AI가 이 행동에 매기는 점수에 곱합니다. 행동 자체의 전투 효과는 그대로입니다.",
+      "En": "Multiplies this action’s evaluation score, leaving its actual combat effect unchanged."
+    },
+    "AiExponent": {
+      "Ko": "AI의 {0} 평가 곡선에 쓰이는 지수입니다. 후보 간 차이가 최종 점수에 반영되는 정도가 달라집니다.",
+      "En": "Exponent in the AI evaluation of {0}. This changes how strongly differences in that input affect its decisions."
+    },
+    "AiThreshold": {
+      "Ko": "AI가 {0} 조건을 만족하는 행동이나 위치를 고를 때 사용하는 기준값입니다.",
+      "En": "Decision threshold for {0}. Changes which candidate actions or positions meet the AI's selection criteria."
+    },
+    "AiWeight": {
+      "Ko": "AI가 가능한 행동·위치·대상을 비교할 때 {0} 요소의 비중을 조정합니다.",
+      "En": "Weights {0} when the AI compares possible actions, positions and targets."
+    }
+  },
+  "Operations": {
+    "DeployCostMult": {
+      "Ko": "전체 배치 비용",
+      "En": "all deployment costs"
+    },
+    "PromotionPointsMult": {
+      "Ko": "진급 포인트 보상",
+      "En": "promotion point rewards"
+    },
+    "EnemyArmyPointsMult": {
+      "Ko": "적 편성 점수",
+      "En": "enemy formation points"
+    },
+    "OperationRatingMult": {
+      "Ko": "작전 평가",
+      "En": "operation rating"
+    },
+    "OCIPointsMult": {
+      "Ko": "OCI 부품 보상",
+      "En": "OCI component rewards"
+    },
+    "PlayerRankPointsMult": {
+      "Ko": "플레이어 계급 점수",
+      "En": "player rank points"
+    },
+    "DeployCostInfantryMult": {
+      "Ko": "보병 배치 비용",
+      "En": "infantry deployment costs"
+    },
+    "DeployCostVehicleMult": {
+      "Ko": "차량 배치 비용",
+      "En": "vehicle deployment costs"
+    },
+    "DeployCostInfantryAccessoryMult": {
+      "Ko": "보병 보조 장비 배치 비용",
+      "En": "infantry accessory deployment costs"
+    },
+    "DeployCostVehicleAccessoryMult": {
+      "Ko": "차량 보조 장비 배치 비용",
+      "En": "vehicle accessory deployment costs"
+    }
+  },
+  "Stats": {
+    "Damage": "피해량",
+    "Accuracy": "명중 능력치",
+    "ArmorPenetration": "장갑 관통",
+    "DamageToArmorDurability": "장갑 내구도 피해",
+    "ActionPoints": "행동력",
+    "Concealment": "은폐",
+    "Defense": "방어",
+    "Detection": "탐지",
+    "Discipline": "규율",
+    "HitpointsPerElement": "구성원당 체력",
+    "PromotionCost": "진급 비용",
+    "SuppressionImpact": "제압 영향",
+    "Vision": "시야 거리"
+  },
+  "NamesKo": {
+    "DisableAfterMission": "임무 종료 후 비활성화",
+    "SupportsIntegrationOfLightWeapons": "경량 무기 통합 허용",
+    "DisableOtherWeaponSlots": "다른 무장 슬롯 비활성화",
+    "AuthorityChangeOnDismiss": "해고 시 지휘력 변화",
+    "InitialDeployedUnits": "초기 배치 병력",
+    "LootDropChancePerItem": "품목별 전리품 확률",
+    "OciChoicesOnTrustLevelGain": "신뢰 단계 상승 시 OCI 선택지 수",
+    "PlanetOperationCooldown": "행성별 작전 대기 기간",
+    "EnemyArmyPointsBonus": "적 편성 추가 점수",
+    "PromotionPointsMult": "진급 포인트 배율",
+    "VictoryPoints": "승리 점수",
+    "CanHaveFriendlyForce": "우군 등장 허용",
+    "CanTimeout": "작전 만료 허용",
+    "Repeatable": "작전 반복 허용",
+    "IdealPlayedMissions": "작전 평가 기준 임무 수",
+    "OperationRewardRarityIncreasePctPerStar": "평가 별당 보상 희귀도 보정",
+    "ReqVictoryPoints": "승리 필요 포인트",
+    "SpecialOfferPriceMult": "특별 상품 가격 배율",
+    "SpecialOfferRarityMult": "특별 상품 희귀도 배율",
+    "SpecialOfferRarityOffset": "특별 상품 희귀도 가산",
+    "RarityMultiplier": "보상 희귀도 배율",
+    "StrengthInNumbersMoraleBonus": "수적 우세 사기 보너스",
+    "InitialTotalTrust": "초기 누적 신뢰도",
+    "OperationFailedProgress": "작전 실패 시 진행도 변화",
+    "OperationWonProgress": "작전 승리 시 진행도 변화",
+    "DefaultSquaddiePerInitialSquad": "초기 분대당 기본 분대원 수",
+    "EnemyStartInSleepMode": "적 대기 상태로 시작",
+    "RoamWhileSleeping": "대기 중 배회 허용",
+    "m_InitialEnemyReinforcementStrengthMult": "최초 적 증원 전력 배율",
+    "m_MaxConcurrentEnemyStrengthMult": "동시 적 전력 상한 배율",
+    "m_MenacePresenceHighPresenceArmyPointsMult": "메나스 주둔 높음 · 적 편성 배율",
+    "m_MenacePresenceLowPresenceArmyPointsMult": "메나스 주둔 낮음 · 적 편성 배율",
+    "m_MissionHasReinforcements": "임무 중 증원 허용",
+    "m_RequiresAIDiscoveredPlayer": "AI의 플레이어 발견 필요",
+    "MaxInstallsCount": "최대 설치 횟수",
+    "OciPointsCosts": "설치 비용",
+    "UnlockSelectWeight": "해금 후보 가중치",
+    "DeployedInTheXMissionsBeforeCurrent": "최근 출격 판정 임무 수",
+    "KilledXCivilianElements": "민간인 사망 수",
+    "KilledXEnemyEntities": "적 개체 처치 수",
+    "KilledXEnemyMiniBosses": "적 중간 보스 처치 수",
+    "LostOverXPercentHitpoints": "체력 손실 기준",
+    "NotDeployedInTheXMissionsBeforeCurrent": "최근 미출격 판정 임무 수",
+    "AccuracyBonus": "정확도 보너스",
+    "AccuracyDropoff": "거리별 명중 감소",
+    "ArmorPenetration": "장갑 관통",
+    "ArmorPenetrationDropoff": "거리별 장갑 관통 감소",
+    "Damage": "피해량",
+    "DamageDropoff": "거리별 피해 감소",
+    "DamagePctCurrentHitpoints": "현재 체력 비례 피해",
+    "DamagePctCurrentHitpointsMin": "현재 체력 비례 피해량 하한",
+    "DamagePctMaxHitpoints": "최대 체력 비례 피해",
+    "DamagePctMaxHitpointsMin": "최대 체력 비례 피해량 하한",
+    "DamageToArmorDurability": "장갑 내구도 피해",
+    "DamageToArmorDurabilityDropoff": "거리별 장갑 내구도 피해 감소",
+    "DamageToArmorDurabilityDropoffMult": "거리별 장갑 내구도 피해 감소 배율",
+    "DamageToArmorDurabilityMult": "장갑 내구도 피해 배율",
+    "IdealRange": "최적 사거리",
+    "MaxRange": "최대 사거리",
+    "MinRange": "최소 사거리",
+    "Suppression": "제압량",
+    "Accuracy": "명중 능력치",
+    "AccuracyMult": "명중 배율",
+    "ActionPoints": "행동력",
+    "ActionPointsMult": "행동력 배율",
+    "AdditionalMovementCost": "추가 이동 비용",
+    "Armor": "장갑",
+    "Concealment": "은폐",
+    "ConcealmentMult": "은폐 배율",
+    "DamageResistance": "피해 저항",
+    "DefenseMult": "방어 배율",
+    "Detection": "탐지",
+    "DetectionMult": "탐지 배율",
+    "Discipline": "규율",
+    "DisciplineMult": "규율 배율",
+    "DurabilityPerElement": "개체당 내구도",
+    "GetDismemberedChanceBonus": "신체 절단 확률 보정",
+    "GetDismemberedChanceMult": "사지 절단 확률 배율",
+    "HitpointsPerElement": "개체당 체력",
+    "HitpointsPerElementMult": "개체당 체력 배율",
+    "SuppressionImpactMult": "제압 영향 배율",
+    "Vision": "시야 거리",
+    "VisionMult": "시야 배율",
+    "ArmyPointCost": "편성 비용",
+    "CanAlliesPassThrough": "아군 통과 허용",
+    "ChanceForFemaleElements": "여성 분대원 생성 확률",
+    "DespawnIfEmpty": "비어 있는 개체 제거",
+    "DestroyPropsOnDeath": "파괴 시 주변 소품 제거",
+    "DestroyPropsRadius": "소품 파괴 반경",
+    "IsAffectedByFatalities": "사망 손실 영향 적용",
+    "IsBlockingLineOfSight": "시야 차단",
+    "IsContainableInEntities": "다른 개체에 수용 가능",
+    "IsDestructible": "파괴 가능",
+    "IsIgnoredForCollateral": "부수 피해 집계 제외",
+    "IsIgnoredInActorCount": "전투원 수 집계 제외",
+    "IsTraversableByInfantry": "보병 통과 허용",
+    "ProvidesCoverWhenDestroyed": "파괴 후 엄폐 제공",
+    "ActionPointCost": "사용 행동 포인트",
+    "AoEChanceToHitCenter": "광역 효과 중심 명중 확률",
+    "ApplyToEntityInsideStructure": "건물 내부 개체에 적용",
+    "CanHitAnotherTile": "다른 타일 피격 허용",
+    "ConeAngle": "원뿔 각도",
+    "HitStrength": "타격 강도",
+    "IgnoreLineOfSightCheckForAoE": "광역 효과 시야 검사 생략",
+    "IgnoreMalfunctionChance": "고장 판정 생략",
+    "IsAlwaysHitting": "항상 명중",
+    "IsDeploymentRequired": "배치 상태 필요",
+    "IsIgnoringCover": "엄폐 무시",
+    "IsLimitedUses": "사용 횟수 제한",
+    "IsLineOfFireNeeded": "사선 확보 필요",
+    "IsOverridingRanges": "스킬 자체 사거리 사용",
+    "IsRemovedAfterCombat": "전투 종료 후 제거",
+    "IsRemovedAfterOperation": "작전 종료 후 제거",
+    "IsSilent": "무음 행동",
+    "IsUsableWhilePinnedDown": "제압 고정 중 사용 허용",
+    "MalfunctionChance": "고장 확률",
+    "Scatter": "분산",
+    "ScatterChance": "분산 확률",
+    "Uses": "기본 사용 횟수",
+    "FixedSupplyCost": "고정 보급 비용",
+    "GrowthPotential": "성장 잠재력",
+    "SquaddieTax": "분대원 비용 보정",
+    "ElevationBlockLoS": "고도별 시야 차단",
+    "AllyMetascoreAgainstThreshold": "아군 평가 점수 기준",
+    "AvoidAlliesPOW": "아군 회피 지수",
+    "AvoidOpponentsPOW": "적 회피 지수",
+    "BehaviorScorePOW": "행동 점수 지수",
+    "BuffBaseScore": "강화 기본 점수",
+    "BuffFromTile": "강화 위치 평가",
+    "BuffTargetValueMult": "강화 대상 가치 배율",
+    "ConsiderAlternativeIfBetterBy": "대안 선택에 필요한 점수 차",
+    "CoverAgainstOpponents": "적 방향 엄폐",
+    "CoverInEachDirectionBonus": "방향별 엄폐 보너스",
+    "CullTilesDistances": "거리별 후보 타일 제외",
+    "DamageBaseScore": "피해 기본 점수",
+    "DamageScoreMult": "피해 점수 배율",
+    "DeploymentConcealmentMult": "배치 시 은폐력 배율",
+    "DistancePickScale": "거리 선택 계수",
+    "DistanceScale": "거리 계수",
+    "DistanceToAdvanceZones": "진격 구역까지 거리",
+    "DistanceToAlliesScore": "아군까지 거리 점수",
+    "DistanceToCurrentTile": "현재 타일까지 거리",
+    "DistanceToZoneDeployScore": "배치 구역까지 거리 점수",
+    "DistanceToZones": "구역까지 거리",
+    "DistanceTooFarForOneTurnMult": "한 턴 내 도달 불가 배율",
+    "EnoughAPToDeployAfterwards": "이동 후 배치 행동 포인트 확보",
+    "EnoughAPToPerformOnlySkillAfterwards": "이동 후 단일 스킬 행동 포인트 확보",
+    "EnoughAPToPerformSkillAfterwards": "이동 후 스킬 행동 포인트 확보",
+    "EntirePathScoreContribution": "전체 경로 점수 비중",
+    "FleeFromOpponentsPOW": "적에게서 후퇴하는 거리 지수",
+    "FriendlyFirePenalty": "아군 오사 불이익",
+    "GainBonusTurnBaseMult": "추가 턴 기본 배율",
+    "GetUpIfNewTileIsBetterBy": "기상에 필요한 타일 점수 차",
+    "IncludeAttacksAgainstAllOpponentsMult": "전체 적 공격 기회 배율",
+    "IncreaseDefensiveStatsMult": "방어 능력 강화 배율",
+    "IncreaseMovementMult": "이동 능력 강화 배율",
+    "IncreaseOffensiveStatsMult": "공격 능력 강화 배율",
+    "InflictDamageFromTile": "피해 행동 위치 평가",
+    "InflictSuppressionFromTile": "제압 행동 위치 평가",
+    "InsideBuildingDuringDeployment": "배치 시 건물 내부 평가",
+    "InvisibleTargetValueMult": "보이지 않는 대상 가치 배율",
+    "MoveBaseScore": "이동 기본 점수",
+    "MoveIfNewTileIsBetterBy": "이동에 필요한 타일 점수 차",
+    "MoveScoreMult": "이동 점수 배율",
+    "NearTileLimit": "근접 타일 한도",
+    "OpportunityLevelPOW": "기회 수준 지수",
+    "OppositeSideDistanceFromOpponentCap": "적 반대편 거리 상한",
+    "PathfindingHiddenFromOpponentsBonus": "경로 탐색 시 은폐 보너스",
+    "PathfindingSafetyCostMult": "경로 탐색 안전 비용 배율",
+    "PickingScoreMultPOW": "선택 점수 배율 지수",
+    "RemoveStunnedMult": "기절 해제 배율",
+    "RemoveSuppressionMult": "제압 해제 배율",
+    "RestoreMoraleMult": "사기 회복 배율",
+    "SafetyPOW": "안전도 지수",
+    "SafetyPostPOW": "안전도 후처리 지수",
+    "SafetyPostScale": "안전도 후처리 계수",
+    "SafetyScale": "안전도 계수",
+    "ScalePositionWithTags": "태그별 위치 평가",
+    "ScoreThresholdWithLimitedUses": "횟수 제한 스킬 사용 기준",
+    "StunBaseScore": "기절 기본 점수",
+    "StunFromTile": "기절 위치 평가",
+    "StunScoreMult": "기절 점수 배율",
+    "SupplyAmmoBaseScore": "탄약 보급 기본 점수",
+    "SupplyAmmoFromTile": "탄약 보급 위치 평가",
+    "SupplyAmmoGoalThreshold": "탄약 보급 기준",
+    "SupplyAmmoNoAmmoMult": "탄약 고갈 시 보급 배율",
+    "SupplyAmmoSpecialWeaponMult": "특수 무기 보급 배율",
+    "SupplyAmmoTargetValueMult": "탄약 보급 대상 가치 배율",
+    "SuppressionBaseScore": "제압 기본 점수",
+    "SuppressionScoreMult": "제압 점수 배율",
+    "TargetDesignatorBaseScore": "표적 지정 기본 점수",
+    "TargetDesignatorFromTile": "표적 지정 위치 평가",
+    "TargetDesignatorScoreMult": "표적 지정 점수 배율",
+    "TargetValueArmorScale": "대상 가치 · 장갑",
+    "TargetValueDamageScale": "대상 가치 · 피해",
+    "TargetValueMaxThreatSuppressScale": "대상 가치 · 최대 위협 제압",
+    "TargetValueStunScale": "대상 가치 · 기절",
+    "TargetValueSuppressionScale": "대상 가치 · 제압",
+    "TargetValueThreatScale": "대상 가치 · 위협",
+    "ThreatFrom2xStunnedOpponents": "위협 · 이중 기절한 적",
+    "ThreatFromFleeingOpponents": "위협 · 도주하는 적",
+    "ThreatFromOpponents": "위협 · 적",
+    "ThreatFromOpponentsAlreadyActed": "위협 · 이미 행동한 적",
+    "ThreatFromOpponentsArmorDamage": "위협 · 적의 장갑 피해",
+    "ThreatFromOpponentsAtHypotheticalPositionsMult": "가상 위치의 적 위협 배율",
+    "ThreatFromOpponentsButAlliesInControl": "위협 · 아군 통제 상황의 적",
+    "ThreatFromOpponentsDamage": "위협 · 적의 피해",
+    "ThreatFromOpponentsNextToVehicleMult": "차량 인접 적 위협 배율",
+    "ThreatFromOpponentsStun": "위협 · 적의 기절 공격",
+    "ThreatFromOpponentsSuppression": "위협 · 적의 제압 공격",
+    "ThreatFromPinnedDownOpponents": "위협 · 제압 고정된 적",
+    "ThreatFromSuppressedOpponents": "위협 · 제압된 적",
+    "ThreatFromTileEffects": "위협 · 타일 효과",
+    "ThreatLevelPOW": "위협 수준 지수",
+    "TileScoreDifferencePow": "타일 점수 차 지수",
+    "UtilityPOW": "효용 지수",
+    "UtilityPostPOW": "효용 후처리 지수",
+    "UtilityPostScale": "효용 후처리 계수",
+    "UtilityScale": "효용 계수",
+    "UtilityThreshold": "효용 기준"
+  },
+  "NamesEn": {
+    "DeployedInTheXMissionsBeforeCurrent": "Recent missions checked for deployment",
+    "NotDeployedInTheXMissionsBeforeCurrent": "Recent missions checked for absence",
+    "LostOverXPercentHitpoints": "HP loss threshold",
+    "KilledXCivilianElements": "Civilians killed",
+    "KilledXEnemyEntities": "Enemy units killed",
+    "KilledXEnemyMiniBosses": "Enemy minibosses killed",
+    "OperationRewardRarityIncreasePctPerStar": "Reward rarity adjustment per star",
+    "OciPointsCosts": "Installation cost",
+    "AoEChanceToHitCenter": "Area effect center hit chance",
+    "IsLineOfFireNeeded": "Requires line of fire",
+    "RequiresAIDiscoveredPlayer": "Requires AI detection of the player",
+    "ElevationBlockLoS": "Sight blocked by elevation",
+    "DamagePctCurrentHitpoints": "Damage based on current HP",
+    "DamagePctCurrentHitpointsMin": "Minimum damage based on current HP",
+    "DamagePctMaxHitpoints": "Damage based on maximum HP",
+    "DamagePctMaxHitpointsMin": "Minimum damage based on maximum HP"
+  },
+  "Effects": [
+    {
+      "Keys": [
+        "RegularItemCount.x",
+        "RegularItemCount.y"
+      ],
+      "Ko": "암시장이 재입고할 때 추첨하는 일반 상품 수의 범위입니다. 이 설정은 다음 재입고부터 반영됩니다.",
+      "En": "Range rolled for the number of regular items when the black market restocks. Changes show from the next restock."
+    },
+    {
+      "Keys": [
+        "PostGateDestroyRegularItemCount.x",
+        "PostGateDestroyRegularItemCount.y"
+      ],
+      "Ko": "게이트가 파괴된 뒤에 쓰는 일반 상품 수의 범위입니다. 그 전에는 일반 상품 수를 사용합니다.",
+      "En": "Range for the number of regular items after the gate is destroyed. The regular item count applies before that."
+    },
+    {
+      "Keys": [
+        "SpecialOfferCount.x",
+        "SpecialOfferCount.y"
+      ],
+      "Ko": "암시장이 재입고할 때 추첨하는 특별 상품 수의 범위입니다.",
+      "En": "Range rolled for the number of special offers when the black market restocks."
+    },
+    {
+      "Keys": [
+        "ItemTimeout.x",
+        "ItemTimeout.y"
+      ],
+      "Ko": "입고된 상품이 목록에 남아 있는 기간의 범위입니다. 남은 기간은 암시장이 재입고할 때 줄어듭니다.",
+      "En": "Range for how long stocked items stay on the list. The remaining time goes down when the black market restocks."
+    },
+    {
+      "Keys": [
+        "MissionSupplies"
+      ],
+      "Ko": "각 임무에 배치할 수 있는 최종 보급 예산입니다.",
+      "En": "Final supply budget available for deployment on each mission."
+    },
+    {
+      "Keys": [
+        "VictoryRequired",
+        "ReqVictoryPoints"
+      ],
+      "Ko": "작전 승리에 필요한 승리 포인트입니다. 높이면 승리에 더 많은 포인트가 필요합니다.",
+      "En": "Points required to win the operation. Higher values require more victory points."
+    },
+    {
+      "Keys": [
+        "VictoryAvailable",
+        "VictoryPoints"
+      ],
+      "Ko": "이 임무가 작전 승리에 기여할 수 있는 승리 포인트입니다.",
+      "En": "Victory points this mission can contribute to its operation."
+    },
+    {
+      "Keys": [
+        "EnemyBudget"
+      ],
+      "Ko": "임무별 보정을 거친 적 편성 예산입니다. 지정하면 임무 간 예산 차이가 사라집니다. 점수당 등장 인원은 부대 구성에 따라 달라집니다.",
+      "En": "Enemy budget after mission modifiers. Set removes budget differences between missions. Force composition determines how many units fit."
+    },
+    {
+      "Keys": [
+        "ArmyPointCost"
+      ],
+      "Ko": "적 부대 편성 시 이 개체가 차지하는 예산입니다. 같은 예산에서 비용이 클수록 편성할 수 있는 수가 줄어듭니다.",
+      "En": "Budget consumed by this unit during force selection. A higher cost leaves less room for other units."
+    },
+    {
+      "Keys": [
+        "EnemyPeak"
+      ],
+      "Ko": "한 임무에서 동시에 등장할 것으로 예상하는 최대 전력입니다. 실제 적 인원이나 증원 횟수를 고정하지 않습니다.",
+      "En": "Estimated peak strength present at one time. It does not fix the number of enemies or reinforcement waves."
+    },
+    {
+      "Keys": [
+        "PrimaryReward",
+        "PrimaryObjectivesPromotionPoints"
+      ],
+      "Ko": "주목표 보상으로 받는 진급 포인트에 적용합니다.",
+      "En": "Promotion points awarded for primary objectives."
+    },
+    {
+      "Keys": [
+        "SecondaryReward",
+        "SecondaryObjectivesPromotionPoints"
+      ],
+      "Ko": "부목표 보상으로 받는 진급 포인트에 적용합니다.",
+      "En": "Promotion points awarded for secondary objectives."
+    },
+    {
+      "Keys": [
+        "RewardWeight"
+      ],
+      "Ko": "보상 추첨에서 각 희귀도에 주는 상대 가중치입니다. 모든 가중치를 같은 비율로 늘리면 반올림을 제외하고 비율이 유지됩니다. 특정 희귀도를 우대하려면 범위를 좁히세요.",
+      "En": "Relative weight of each rarity in reward rolls. Scaling all weights equally preserves their proportions apart from rounding. Narrow the range to favor particular rarities."
+    },
+    {
+      "Keys": [
+        "MarketWeight"
+      ],
+      "Ko": "재입고 시 희귀도별 추첨 비중입니다. 예를 들어 두 후보의 가중치가 2와 1이면 비율은 2 대 1입니다. 입고 수량은 따로 정해집니다.",
+      "En": "Relative weight in black market stock rolls. For example, weights of 2 and 1 give relative odds of two to one. Stock quantity is separate."
+    },
+    {
+      "Keys": [
+        "PromotionCost"
+      ],
+      "Ko": "계급 기본 비용과 각종 배율을 적용한 뒤의 진급 비용입니다. 계급별 기본 비용은 고급 데이터에서 편집합니다.",
+      "En": "Final promotion cost after rank and other modifiers. Edit base costs by rank under Advanced data."
+    },
+    {
+      "Keys": [
+        "MarketBuy"
+      ],
+      "Ko": "암시장을 열 때 상인의 판매 물품에 적용할 가격 계수입니다. 지정 1은 가격 보정 없음, 배율 100%는 기존 계수 유지입니다. 보유품을 팔 때는 암시장 재판매 가치를 사용합니다.",
+      "En": "Sets the merchant price factor when the market opens. Set 1 removes the factor’s markup or discount. Scale 100% keeps the existing factor. Resale applies when selling your items."
+    },
+    {
+      "Keys": [
+        "ActionPoints"
+      ],
+      "Ko": "전투원이 한 턴에 이동·공격 등에 쓸 수 있는 행동 포인트입니다.",
+      "En": "Action points available for movement, attacks and other actions in a turn."
+    },
+    {
+      "Keys": [
+        "SkillApCost",
+        "ActionPointCost"
+      ],
+      "Ko": "스킬 한 번 사용 시 소비하는 행동 포인트입니다.",
+      "En": "Action points spent to activate the skill once."
+    },
+    {
+      "Keys": [
+        "Accuracy",
+        "AccuracyBonus"
+      ],
+      "Ko": "명중 판정에 쓰는 정확도입니다. 최종 명중 확률은 다른 전투 조건에도 영향을 받습니다.",
+      "En": "Accuracy used in the hit roll. Other combat conditions also affect the final hit chance."
+    },
+    {
+      "Keys": [
+        "Damage"
+      ],
+      "Ko": "공격이 대상에 입히는 피해량에 적용합니다.",
+      "En": "Damage dealt to the target by an attack."
+    },
+    {
+      "Keys": [
+        "ArmorPenetration"
+      ],
+      "Ko": "공격이 대상의 장갑을 관통하는 능력입니다.",
+      "En": "Ability of the attack to penetrate the target’s armor."
+    },
+    {
+      "Keys": [
+        "ArmorDamage",
+        "DamageToArmorDurability"
+      ],
+      "Ko": "공격이 대상 장갑의 내구도를 얼마나 깎는지 정합니다.",
+      "En": "Durability damage inflicted on the target’s armor."
+    },
+    {
+      "Keys": [
+        "Suppression"
+      ],
+      "Ko": "공격이 대상에 누적시키는 제압력입니다.",
+      "En": "Suppression inflicted on the target by an attack."
+    },
+    {
+      "Keys": [
+        "Vision"
+      ],
+      "Ko": "전투원이 볼 수 있는 거리에 적용합니다.",
+      "En": "Distance the combatant can see."
+    },
+    {
+      "Keys": [
+        "Discipline"
+      ],
+      "Ko": "제압 등 전투 스트레스에 대응할 때 쓰이는 결속력입니다.",
+      "En": "Discipline used to resist combat pressure."
+    },
+    {
+      "Keys": [
+        "Concealment"
+      ],
+      "Ko": "적에게 발견되기 어려운 정도입니다.",
+      "En": "Concealment used when enemies try to spot this unit."
+    },
+    {
+      "Keys": [
+        "IncomingDamage"
+      ],
+      "Ko": "방어자가 받는 피해에 곱합니다. 지정 0.5는 이 단계의 피해를 절반으로 줄입니다.",
+      "En": "Multiplies damage sustained by the defender. Set 0.5 halves damage at this step."
+    },
+    {
+      "Keys": [
+        "ArmorDurability",
+        "DurabilityPerElement"
+      ],
+      "Ko": "분대원 한 명당 장갑 내구도입니다.",
+      "En": "Armor durability per individual element of the unit."
+    },
+    {
+      "Keys": [
+        "EnterCost",
+        "LeaveCost"
+      ],
+      "Ko": "차량 승하차 동작에 소모되는 행동 포인트입니다.",
+      "En": "AP cost of the selected vehicle embark or disembark action."
+    },
+    {
+      "Keys": [
+        "Detection"
+      ],
+      "Ko": "은폐한 적을 발견할 때 사용하는 탐지력입니다.",
+      "En": "Detection stat used to spot concealed enemies."
+    },
+    {
+      "Keys": [
+        "MinCountdown"
+      ],
+      "Ko": "이 활동의 발동 대기 범위에서 가장 짧은 값입니다. 최댓값과 같으면 대기 시간이 고정됩니다.",
+      "En": "Shortest countdown for this activity. Matching the maximum fixes the countdown."
+    },
+    {
+      "Keys": [
+        "MaxCountdown"
+      ],
+      "Ko": "이 활동이 발동하기까지의 최장 카운트다운입니다. 최솟값 이상이어야 합니다.",
+      "En": "Longest countdown before this activity triggers. Keep it at or above the minimum."
+    },
+    {
+      "Keys": [
+        "DisableAfterMission"
+      ],
+      "Ko": "임무가 끝나면 이 활동 또는 자산의 효과를 비활성화합니다.",
+      "En": "Disables this activity or asset after the mission."
+    },
+    {
+      "Keys": [
+        "ReqCampaignProgress.x"
+      ],
+      "Ko": "이 적 편성이 출현 후보에 들어가는 최소 캠페인 진행도입니다. 낮추면 캠페인 초반부터 후보가 될 수 있습니다.",
+      "En": "Minimum campaign progress at which this enemy formation is eligible. Lower it to allow the formation to appear earlier."
+    },
+    {
+      "Keys": [
+        "ApplyWearyAfterXConsecutiveMissions.x"
+      ],
+      "Ko": "분대장이나 파일럿에게 피로가 생길 수 있는 최소 연속 출격 횟수입니다. 높이면 가장 이른 피로 발생이 늦어집니다. 피로 없음이 켜져 있으면 피로가 발생하지 않습니다.",
+      "En": "Earliest consecutive deployment that can cause weariness for a leader or pilot. Raise this to delay the earliest onset. No exhaustion disables weariness entirely."
+    },
+    {
+      "Keys": [
+        "ApplyWearyAfterXConsecutiveMissions.y"
+      ],
+      "Ko": "피로 발생 시점을 정하는 연속 출격 횟수 범위의 상한입니다. 하한과 같은 값이면 피로 발생 기준이 고정됩니다.",
+      "En": "Upper end of the consecutive-deployment threshold for weariness. Set it equal to the lower bound for a fixed threshold."
+    },
+    {
+      "Keys": [
+        "ReqCampaignProgress.y"
+      ],
+      "Ko": "이 적 편성이 출현 후보로 남을 수 있는 최대 캠페인 진행도입니다. 높이면 캠페인 후반까지 후보로 유지할 수 있습니다.",
+      "En": "Maximum campaign progress at which this enemy formation is eligible. Raise it to keep the formation available later in the campaign."
+    },
+    {
+      "Keys": [
+        "SupportsIntegrationOfLightWeapons"
+      ],
+      "Ko": "이 모듈식 차량 무장에 경량 무기를 통합할 수 있게 합니다.",
+      "En": "Allow light weapons to be integrated into this modular vehicle weapon."
+    },
+    {
+      "Keys": [
+        "DisableOtherWeaponSlots"
+      ],
+      "Ko": "켜면 이 차량 무장을 장착했을 때 다른 무장 슬롯을 사용할 수 없습니다.",
+      "En": "When enabled, equipping this vehicle weapon disables the other weapon slots."
+    },
+    {
+      "Keys": [
+        "AuthorityChangeOnDismiss"
+      ],
+      "Ko": "분대장을 해고할 때 지휘력이 얼마나 변하는지 정합니다.",
+      "En": "Change to authority when a leader is dismissed."
+    },
+    {
+      "Keys": [
+        "InitialDeployedUnits"
+      ],
+      "Ko": "초기 배치 병력 수 계산에 사용하는 기본값입니다.",
+      "En": "Starting unit count used for deployment."
+    },
+    {
+      "Keys": [
+        "LootDropChancePerItem"
+      ],
+      "Ko": "개별 품목의 전리품 드롭 판정에 사용하는 확률입니다.",
+      "En": "Drop chance used for each individual loot item."
+    },
+    {
+      "Keys": [
+        "MaxAuthorityChangePerHiredLeader"
+      ],
+      "Ko": "고용 중인 분대장 한 명당 최대 지휘력 변화량입니다. 지휘력 탭에서 고용당 감소량을 입력하면 그 값이 우선합니다.",
+      "En": "Signed change to maximum authority per hire. A reduction entered on the Authority tab takes priority."
+    },
+    {
+      "Keys": [
+        "OciChoicesOnTrustLevelGain"
+      ],
+      "Ko": "신뢰 단계가 오를 때 제시할 OCI 선택지 수입니다.",
+      "En": "Number of OCI choices offered on a trust level gain."
+    },
+    {
+      "Keys": [
+        "PlanetOperationCooldown"
+      ],
+      "Ko": "같은 행성에 작전이 다시 배정되기까지의 대기 기간입니다.",
+      "En": "Cooldown before another operation is offered on the planet."
+    },
+    {
+      "Keys": [
+        "EnemyArmyPointsBonus"
+      ],
+      "Ko": "임무의 적 편성 예산에 더할 점수입니다.",
+      "En": "Extra points added to the mission’s enemy army budget."
+    },
+    {
+      "Keys": [
+        "EnemyArmyPointsMult"
+      ],
+      "Ko": "임무의 적 편성 점수에 곱합니다.",
+      "En": "Scales enemy army points for this mission."
+    },
+    {
+      "Keys": [
+        "PlayerSupplyMult"
+      ],
+      "Ko": "임무의 플레이어 배치 보급량에 곱합니다.",
+      "En": "Scales the player’s deployment supply budget."
+    },
+    {
+      "Keys": [
+        "PromotionPointsMult"
+      ],
+      "Ko": "지급되는 진급 포인트 보상에 곱합니다.",
+      "En": "Multiplier on awarded promotion points."
+    },
+    {
+      "Keys": [
+        "CanHaveFriendlyForce"
+      ],
+      "Ko": "이 작전에 우군이 등장할 수 있는지 정합니다.",
+      "En": "Allows this operation to include friendly forces."
+    },
+    {
+      "Keys": [
+        "CanTimeout"
+      ],
+      "Ko": "시간 경과로 이 작전이 만료될 수 있는지 정합니다.",
+      "En": "Allows this operation to expire."
+    },
+    {
+      "Keys": [
+        "Repeatable"
+      ],
+      "Ko": "캠페인 중 같은 작전이 다시 등장할 수 있는지 정합니다.",
+      "En": "Allows the same operation to be offered again."
+    },
+    {
+      "Keys": [
+        "IdealPlayedMissions"
+      ],
+      "Ko": "작전 평가에 사용하는 기준 임무 수행 수입니다.",
+      "En": "Reference number of missions played for the operation."
+    },
+    {
+      "Keys": [
+        "OperationRewardRarityIncreasePctPerStar"
+      ],
+      "Ko": "작전 평가 별 하나당 보상 희귀도에 적용되는 보정입니다. 표시된 게임 원본 단위로 입력하세요.",
+      "En": "Reward rarity adjustment per operation rating star. Enter the value in the same units as the displayed game value."
+    },
+    {
+      "Keys": [
+        "SpecialOfferPriceMult"
+      ],
+      "Ko": "암시장 특별 상품의 가격에 곱합니다.",
+      "En": "Price multiplier for black market special offers."
+    },
+    {
+      "Keys": [
+        "SpecialOfferRarityMult"
+      ],
+      "Ko": "특별 상품의 희귀도 계산에 곱하는 계수입니다. 지정 1이면 이 배율의 영향을 없앱니다.",
+      "En": "Scales rarity for special offers. Set 1 makes this factor neutral."
+    },
+    {
+      "Keys": [
+        "SpecialOfferRarityOffset"
+      ],
+      "Ko": "특별 상품의 희귀도 계산에 더하는 값입니다. 지정 0이면 이 보정을 없앱니다.",
+      "En": "Offsets rarity for special offers. Set 0 removes this offset."
+    },
+    {
+      "Keys": [
+        "RarityMultiplier"
+      ],
+      "Ko": "이 보상표의 희귀도 계산에 곱합니다.",
+      "En": "Multiplier on rarity for this reward table."
+    },
+    {
+      "Keys": [
+        "StrengthInNumbersMoraleBonus"
+      ],
+      "Ko": "이 진영의 수적 우세가 주는 사기 보너스입니다.",
+      "En": "Morale bonus from strength in numbers for this faction."
+    },
+    {
+      "Keys": [
+        "InitialTotalTrust"
+      ],
+      "Ko": "스토리 진영과의 초기 누적 신뢰도입니다.",
+      "En": "Starting total trust with the story faction."
+    },
+    {
+      "Keys": [
+        "OperationFailedProgress",
+        "OperationWonProgress"
+      ],
+      "Ko": "해당 작전 결과가 캠페인 진행도를 얼마나 바꾸는지 정합니다.",
+      "En": "Campaign progress change for the indicated operation outcome."
+    },
+    {
+      "Keys": [
+        "DefaultSquaddiePerInitialSquad"
+      ],
+      "Ko": "시작 분대 하나에 배정하는 기본 분대원 수입니다.",
+      "En": "Default number of squaddies assigned to each initial squad."
+    },
+    {
+      "Keys": [
+        "EnemyStartInSleepMode"
+      ],
+      "Ko": "임무가 시작될 때 적이 대기 상태에 들어갑니다. 대기 중 이동 허용은 별도입니다.",
+      "En": "Enemies begin the mission dormant. Roaming while dormant is a separate setting."
+    },
+    {
+      "Keys": [
+        "RoamWhileSleeping"
+      ],
+      "Ko": "대기 상태의 적이 배회할 수 있습니다. 이 설정만으로 적이 대기 상태로 시작하지는 않습니다.",
+      "En": "Allows dormant enemies to roam. It does not put them into that state."
+    },
+    {
+      "Keys": [
+        "MinCampaignProgress"
+      ],
+      "Ko": "이 콘텐츠가 등장할 수 있는 최소 캠페인 진행도입니다.",
+      "En": "Minimum campaign progress before this content can appear."
+    },
+    {
+      "Keys": [
+        "InitialEnemyReinforcementStrengthMult"
+      ],
+      "Ko": "첫 적 증원 규모에 곱합니다.",
+      "En": "Multiplier on initial enemy reinforcement strength."
+    },
+    {
+      "Keys": [
+        "MaxConcurrentEnemyStrengthMult"
+      ],
+      "Ko": "동시에 존재할 수 있는 적 전력 한도에 곱합니다.",
+      "En": "Scales maximum simultaneous enemy strength."
+    },
+    {
+      "Keys": [
+        "MenacePresenceHighPresenceArmyPointsMult",
+        "MenacePresenceLowPresenceArmyPointsMult"
+      ],
+      "Ko": "표시된 위협 주둔 단계에서 적 편성 예산에 곱합니다.",
+      "En": "Enemy army budget multiplier at the indicated presence level."
+    },
+    {
+      "Keys": [
+        "MissionHasReinforcements"
+      ],
+      "Ko": "이 임무에서 적 증원을 사용할 수 있게 합니다.",
+      "En": "Enables reinforcements in this mission."
+    },
+    {
+      "Keys": [
+        "RequiresAIDiscoveredPlayer"
+      ],
+      "Ko": "해당 임무 조건에 AI의 플레이어 발견을 요구합니다.",
+      "En": "Requires the AI to have discovered the player for this mission condition."
+    },
+    {
+      "Keys": [
+        "MaxInstallsCount"
+      ],
+      "Ko": "같은 함선 업그레이드를 설치할 수 있는 횟수입니다.",
+      "En": "Maximum number of installations of this ship upgrade."
+    },
+    {
+      "Keys": [
+        "OciPointsCosts"
+      ],
+      "Ko": "함선 업그레이드 설치에 소비하는 OCI 부품 수입니다.",
+      "En": "OCI components spent to install the ship upgrade."
+    },
+    {
+      "Keys": [
+        "UnlockSelectWeight"
+      ],
+      "Ko": "해금 후보를 뽑을 때 이 업그레이드에 주는 상대 가중치입니다.",
+      "En": "Relative weight when selecting this upgrade for unlock."
+    },
+    {
+      "Keys": [
+        "DeployedInTheXMissionsBeforeCurrent",
+        "NotDeployedInTheXMissionsBeforeCurrent"
+      ],
+      "Ko": "분대장의 출전·미출전 감정 조건이 살펴보는 최근 임무 수입니다.",
+      "En": "Number of recent missions considered for deployment-related emotional states."
+    },
+    {
+      "Keys": [
+        "KilledXCivilianElements",
+        "KilledXEnemyEntities",
+        "KilledXEnemyMiniBosses"
+      ],
+      "Ko": "해당 감정 상태 조건을 충족하는 데 필요한 처치 수입니다.",
+      "En": "Kill count required by the indicated emotional-state condition."
+    },
+    {
+      "Keys": [
+        "LostOverXPercentHitpoints"
+      ],
+      "Ko": "감정 상태의 체력 손실 조건을 발동시키는 백분율입니다.",
+      "En": "Health loss percentage required for this emotional-state condition."
+    },
+    {
+      "Keys": [
+        "BlackMarketMaxQuantity"
+      ],
+      "Ko": "암시장이 이 품목을 보유할 수 있는 최대 수량입니다.",
+      "En": "Maximum quantity of this item in black market stock."
+    },
+    {
+      "Keys": [
+        "TradeValue"
+      ],
+      "Ko": "매매 가격 계산의 기준이 되는 아이템 가치입니다.",
+      "En": "Base item value used to calculate trade prices."
+    },
+    {
+      "Keys": [
+        "Rarity"
+      ],
+      "Ko": "이 항목이 등장하거나 보상에 포함될 때 쓰는 희귀도입니다.",
+      "En": "Rarity used when selecting this entry for availability or rewards."
+    },
+    {
+      "Keys": [
+        "IdealRange"
+      ],
+      "Ko": "명중·피해 등의 거리 보정을 계산할 때 쓰는 최적 거리입니다. 최대 사거리와 별개입니다.",
+      "En": "Reference distance for range-based adjustments. Maximum range is set separately."
+    },
+    {
+      "Keys": [
+        "MinRange"
+      ],
+      "Ko": "이 거리보다 가까운 목표는 해당 사거리 범위 밖입니다.",
+      "En": "Targets closer than this fall outside the range."
+    },
+    {
+      "Keys": [
+        "MaxRange"
+      ],
+      "Ko": "해당 사거리로 목표를 지정할 수 있는 가장 먼 거리입니다.",
+      "En": "Farthest target distance allowed by this range."
+    },
+    {
+      "Keys": [
+        "DamagePctCurrentHitpoints"
+      ],
+      "Ko": "대상의 남은 체력에 비례하는 피해입니다. 체력을 잃은 대상일수록 기준량이 작아집니다.",
+      "En": "Uses remaining HP as the damage basis, so a wounded target has a smaller basis."
+    },
+    {
+      "Keys": [
+        "DamagePctMaxHitpoints"
+      ],
+      "Ko": "대상의 최대 체력을 기준으로 계산합니다. 남은 체력이 줄어도 기준량은 같습니다.",
+      "En": "Uses maximum HP as the damage basis even when the target is wounded."
+    },
+    {
+      "Keys": [
+        "DamagePctCurrentHitpointsMin"
+      ],
+      "Ko": "남은 체력에 비례한 피해가 낮을 때 적용할 하한입니다.",
+      "En": "Lower limit for damage based on remaining HP."
+    },
+    {
+      "Keys": [
+        "DamagePctMaxHitpointsMin"
+      ],
+      "Ko": "최대 체력에 비례한 피해가 낮을 때 적용할 하한입니다.",
+      "En": "Lower limit for damage based on maximum HP."
+    },
+    {
+      "Keys": [
+        "AdditionalMovementCost"
+      ],
+      "Ko": "장착자가 이동할 때 추가로 소비하는 행동 포인트입니다.",
+      "En": "Additional action point cost of movement for the wearer."
+    },
+    {
+      "Keys": [
+        "Armor"
+      ],
+      "Ko": "장착자가 장갑 판정에 사용하는 방호 수치입니다.",
+      "En": "Protection used for the wearer’s armor checks."
+    },
+    {
+      "Keys": [
+        "DamageResistance"
+      ],
+      "Ko": "장착자가 피해를 받을 때 적용하는 저항 수치입니다.",
+      "En": "Resistance applied to damage taken by the wearer."
+    },
+    {
+      "Keys": [
+        "HitpointsPerElement"
+      ],
+      "Ko": "분대원 한 명당 체력입니다.",
+      "En": "Hitpoints per individual element of the unit."
+    },
+    {
+      "Keys": [
+        "GetDismemberedChanceBonus"
+      ],
+      "Ko": "장착자의 사지 절단 확률 계산에 더하는 보정입니다.",
+      "En": "Additive adjustment to the wearer’s dismemberment chance."
+    },
+    {
+      "Keys": [
+        "GetDismemberedChanceMult"
+      ],
+      "Ko": "장착자의 사지 절단 확률 계산에 곱하는 계수입니다. 지정 1은 보정 없음입니다.",
+      "En": "Factor in the wearer’s dismemberment chance. Set 1 makes this factor neutral."
+    },
+    {
+      "Keys": [
+        "CanAlliesPassThrough"
+      ],
+      "Ko": "아군이 이 개체가 있는 타일을 통과할 수 있게 합니다.",
+      "En": "Allows allies to pass through the tile occupied by this entity."
+    },
+    {
+      "Keys": [
+        "IsTraversableByInfantry"
+      ],
+      "Ko": "보병이 이 개체가 차지한 타일을 통과할 수 있게 합니다.",
+      "En": "Allows infantry to cross the tile occupied by this entity."
+    },
+    {
+      "Keys": [
+        "ChanceForFemaleElements"
+      ],
+      "Ko": "생성되는 분대 구성원의 성별을 선택할 때 사용하는 확률입니다.",
+      "En": "Chance used when selecting female elements during unit generation."
+    },
+    {
+      "Keys": [
+        "DespawnIfEmpty"
+      ],
+      "Ko": "구성원이 남지 않은 개체를 전장에서 제거합니다.",
+      "En": "Removes the entity from the battlefield when empty."
+    },
+    {
+      "Keys": [
+        "DestroyPropsOnDeath"
+      ],
+      "Ko": "이 개체가 파괴될 때 주변 소품도 파괴합니다. 영향을 받을 거리는 파괴 반경에서 정합니다.",
+      "En": "Destroys nearby props when this entity is destroyed. The radius controls the affected area."
+    },
+    {
+      "Keys": [
+        "DestroyPropsRadius"
+      ],
+      "Ko": "파괴 시 소품 제거를 켰을 때 영향을 받을 주변 범위입니다.",
+      "En": "Area affected when destruction of nearby props is enabled."
+    },
+    {
+      "Keys": [
+        "IsAffectedByFatalities"
+      ],
+      "Ko": "사망 손실이 이 개체에 영향을 주는지 정합니다.",
+      "En": "Determines whether fatalities affect this entity."
+    },
+    {
+      "Keys": [
+        "IsBlockingLineOfSight"
+      ],
+      "Ko": "이 개체가 시야를 가로막도록 합니다.",
+      "En": "Makes this entity obstruct sight lines through it."
+    },
+    {
+      "Keys": [
+        "ElevationBlockLoS"
+      ],
+      "Ko": "이 지형에서 고저 차에 따른 시야 차단 판정에 사용됩니다.",
+      "En": "Used when checking whether elevation blocks sight in this biome."
+    },
+    {
+      "Keys": [
+        "IsContainableInEntities"
+      ],
+      "Ko": "이 개체를 다른 개체 안에 수용할 수 있게 합니다.",
+      "En": "Allows this entity to be contained inside another entity."
+    },
+    {
+      "Keys": [
+        "IsDestructible"
+      ],
+      "Ko": "전투 중 이 개체가 파괴될 수 있게 합니다.",
+      "En": "Allows this entity to be destroyed in combat."
+    },
+    {
+      "Keys": [
+        "IsIgnoredForCollateral"
+      ],
+      "Ko": "이 개체를 부수 피해 집계에서 제외합니다.",
+      "En": "Excludes this entity from collateral damage accounting."
+    },
+    {
+      "Keys": [
+        "IsIgnoredInActorCount"
+      ],
+      "Ko": "전투원 수를 셀 때 이 개체를 제외합니다.",
+      "En": "Excludes this entity when counting combatants."
+    },
+    {
+      "Keys": [
+        "ProvidesCoverWhenDestroyed"
+      ],
+      "Ko": "파괴된 개체가 엄폐물을 제공하게 합니다.",
+      "En": "Provides cover after the entity is destroyed."
+    },
+    {
+      "Keys": [
+        "AoEChanceToHitCenter"
+      ],
+      "Ko": "광역 스킬이 중앙 타일을 명중할 확률입니다.",
+      "En": "Chance that the area effect hits its center tile."
+    },
+    {
+      "Keys": [
+        "ApplyToEntityInsideStructure"
+      ],
+      "Ko": "건물 안의 개체도 스킬 효과의 대상으로 삼습니다.",
+      "En": "Allows the skill to affect entities inside a structure."
+    },
+    {
+      "Keys": [
+        "CanHitAnotherTile",
+        "Scatter",
+        "ScatterChance"
+      ],
+      "Ko": "공격이 목표 타일에서 빗나가 다른 타일로 분산되는 판정에 적용합니다.",
+      "En": "Controls the indicated part of the scatter roll away from the targeted tile."
+    },
+    {
+      "Keys": [
+        "ConeAngle"
+      ],
+      "Ko": "원뿔형 스킬의 효과가 퍼지는 각도입니다.",
+      "En": "Angle covered by the cone-shaped skill."
+    },
+    {
+      "Keys": [
+        "HitStrength"
+      ],
+      "Ko": "명중 시 스킬이 가하는 타격 강도입니다.",
+      "En": "Impact strength applied when the skill hits."
+    },
+    {
+      "Keys": [
+        "IgnoreLineOfSightCheckForAoE"
+      ],
+      "Ko": "광역 효과의 타일별 시야 검사를 생략합니다.",
+      "En": "Skips line-of-sight checks for the area effect."
+    },
+    {
+      "Keys": [
+        "IgnoreMalfunctionChance"
+      ],
+      "Ko": "이 스킬을 쓸 때 고장 확률 판정을 건너뜁니다.",
+      "En": "Bypasses the malfunction roll when using this skill."
+    },
+    {
+      "Keys": [
+        "MalfunctionChance"
+      ],
+      "Ko": "고장 판정을 생략하지 않는 경우 스킬 사용 시 적용하는 확률입니다.",
+      "En": "Chance of malfunction on use when the skill checks for it."
+    },
+    {
+      "Keys": [
+        "IsAlwaysHitting"
+      ],
+      "Ko": "스킬이 항상 명중하도록 합니다.",
+      "En": "Makes the skill always hit."
+    },
+    {
+      "Keys": [
+        "IsDeploymentRequired"
+      ],
+      "Ko": "스킬 사용 전에 배치 상태를 요구합니다.",
+      "En": "Requires deployment before using the skill."
+    },
+    {
+      "Keys": [
+        "IsIgnoringCover"
+      ],
+      "Ko": "스킬이 엄폐를 무시하도록 합니다.",
+      "En": "Makes the skill ignore cover."
+    },
+    {
+      "Keys": [
+        "IsLimitedUses"
+      ],
+      "Ko": "스킬을 쓸 수 있는 횟수를 제한합니다. 횟수는 기본 사용 횟수에서 정합니다.",
+      "En": "Enables a use limit for this skill. Set the number separately under Uses."
+    },
+    {
+      "Keys": [
+        "Uses"
+      ],
+      "Ko": "사용 횟수 제한이 있는 스킬의 기본 횟수입니다. 행동 포인트 비용은 따로 계산합니다.",
+      "En": "Base uses for a limited-use skill. AP costs are separate."
+    },
+    {
+      "Keys": [
+        "IsLineOfFireNeeded"
+      ],
+      "Ko": "스킬 사용에 사선 확보를 요구합니다.",
+      "En": "Requires a clear line of fire to use the skill."
+    },
+    {
+      "Keys": [
+        "IsOverridingRanges"
+      ],
+      "Ko": "스킬의 자체 사거리 설정을 사용합니다.",
+      "En": "Uses the skill’s own range settings."
+    },
+    {
+      "Keys": [
+        "IsRemovedAfterCombat"
+      ],
+      "Ko": "전투가 끝나면 이 스킬을 제거합니다. 작전 종료를 기다리지 않습니다.",
+      "En": "Removes the skill when combat ends, even if the operation continues."
+    },
+    {
+      "Keys": [
+        "IsRemovedAfterOperation"
+      ],
+      "Ko": "작전이 끝날 때 이 스킬을 제거합니다. 전투 종료 시 제거 설정이 먼저 적용될 수 있습니다.",
+      "En": "Removes the skill at the end of the operation. Removal after combat can take effect earlier."
+    },
+    {
+      "Keys": [
+        "IsSilent"
+      ],
+      "Ko": "스킬 사용을 무음 행동으로 처리합니다.",
+      "En": "Treats use of this skill as silent."
+    },
+    {
+      "Keys": [
+        "IsUsableWhilePinnedDown"
+      ],
+      "Ko": "제압으로 고정된 상태에서도 이 스킬을 사용할 수 있게 합니다.",
+      "En": "Allows use of the skill while pinned down."
+    },
+    {
+      "Keys": [
+        "FixedSupplyCost"
+      ],
+      "Ko": "이 분대장의 배치에 적용하는 고정 보급 비용입니다.",
+      "En": "Fixed supply cost for deploying this leader."
+    },
+    {
+      "Keys": [
+        "GrowthPotential"
+      ],
+      "Ko": "분대장의 성장 계산에 사용하는 잠재력입니다.",
+      "En": "Potential used for leader growth."
+    },
+    {
+      "Keys": [
+        "HiringCosts"
+      ],
+      "Ko": "이 분대장을 고용할 때 지불하는 지휘력입니다. 고정 시작 팀은 고용비 차감을 켠 경우에만 냅니다.",
+      "En": "Authority paid to hire this leader. Fixed starting teams pay only when starting hiring charges are enabled."
+    },
+    {
+      "Keys": [
+        "SquaddieTax"
+      ],
+      "Ko": "분대장에 적용되는 분대원 비용 보정입니다.",
+      "En": "Squaddie cost adjustment associated with this leader."
+    },
+    {
+      "Keys": [
+        "AllyMetascoreAgainstThreshold"
+      ],
+      "Ko": "아군에 대한 평가 점수를 비교할 기준입니다. AI가 아군을 고려하는 행동의 후보 선정에 쓰입니다.",
+      "En": "Threshold for the AI’s aggregate evaluation involving allies."
+    },
+    {
+      "Keys": [
+        "AvoidAlliesPOW",
+        "AvoidOpponentsPOW",
+        "FleeFromOpponentsPOW"
+      ],
+      "Ko": "아군 회피·적 회피·후퇴 중 표시한 거리 평가의 지수입니다. 거리에 따른 이동 후보의 점수 차이를 바꿉니다.",
+      "En": "Exponent on the indicated avoidance or retreat distance evaluation. Changes how strongly distance separates candidate moves."
+    },
+    {
+      "Keys": [
+        "BehaviorScorePOW",
+        "PickingScoreMultPOW"
+      ],
+      "Ko": "행동 점수가 최종 선택에 반영되는 곡선을 바꿉니다. 후보 간 점수 차이의 영향이 달라집니다.",
+      "En": "Shapes how differences in candidate behavior scores influence the final choice."
+    },
+    {
+      "Keys": [
+        "ConsiderAlternativeIfBetterBy",
+        "GetUpIfNewTileIsBetterBy",
+        "MoveIfNewTileIsBetterBy"
+      ],
+      "Ko": "다른 행동이나 타일로 전환할 때 요구하는 점수 개선 폭입니다. 높을수록 작은 이점만으로 전환하지 않습니다.",
+      "En": "Minimum score improvement needed to choose the indicated alternative action or position."
+    },
+    {
+      "Keys": [
+        "CoverAgainstOpponents",
+        "CoverInEachDirectionBonus"
+      ],
+      "Ko": "상대 방향과 각 방위의 엄폐를 이동 후보 타일의 평가에 반영합니다.",
+      "En": "Weights cover against opponents or from additional directions when the AI evaluates a tile."
+    },
+    {
+      "Keys": [
+        "CullTilesDistances",
+        "NearTileLimit"
+      ],
+      "Ko": "AI가 이동을 검토할 때 거리로 후보 타일을 추리는 기준입니다.",
+      "En": "Distance criterion used to narrow the AI’s candidate tiles."
+    },
+    {
+      "Keys": [
+        "DistancePickScale",
+        "DistanceScale",
+        "DistanceToAdvanceZones",
+        "DistanceToAlliesScore",
+        "DistanceToCurrentTile",
+        "DistanceToZoneDeployScore",
+        "DistanceToZones"
+      ],
+      "Ko": "표시된 대상까지의 거리가 위치 또는 이동 후보 점수에 미치는 영향을 조정합니다.",
+      "En": "Weights the indicated distance when comparing movement or deployment positions."
+    },
+    {
+      "Keys": [
+        "DistanceTooFarForOneTurnMult"
+      ],
+      "Ko": "한 턴에 도달하지 못하는 위치의 이동 점수에 곱합니다.",
+      "En": "Scales the score of a position that cannot be reached this turn."
+    },
+    {
+      "Keys": [
+        "EnoughAPToDeployAfterwards",
+        "EnoughAPToPerformOnlySkillAfterwards",
+        "EnoughAPToPerformSkillAfterwards"
+      ],
+      "Ko": "이동 후 배치나 스킬을 사용할 행동 포인트가 남는지 평가할 때 반영합니다.",
+      "En": "Weights moves that leave enough AP for the indicated follow-up deployment or skill use."
+    },
+    {
+      "Keys": [
+        "EntirePathScoreContribution"
+      ],
+      "Ko": "목적지 외에 이동 경로 전체의 평가가 이동 점수에 들어가는 비중입니다.",
+      "En": "Contribution of the entire route to the score of a move, beyond its destination."
+    },
+    {
+      "Keys": [
+        "FriendlyFirePenalty"
+      ],
+      "Ko": "아군 오사 위험이 있는 공격의 평가에서 빼는 불이익입니다.",
+      "En": "Penalty on attacks that risk hitting allies."
+    },
+    {
+      "Keys": [
+        "GainBonusTurnBaseMult"
+      ],
+      "Ko": "추가 턴 획득 행동의 기본 평가에 곱합니다.",
+      "En": "Multiplier on the base score of an action that grants an extra turn."
+    },
+    {
+      "Keys": [
+        "IncludeAttacksAgainstAllOpponentsMult"
+      ],
+      "Ko": "여러 적에 대한 공격 기회를 평가에 반영하는 비중입니다.",
+      "En": "Weights attack opportunities against all opponents when scoring a candidate."
+    },
+    {
+      "Keys": [
+        "IncreaseDefensiveStatsMult",
+        "IncreaseMovementMult",
+        "IncreaseOffensiveStatsMult"
+      ],
+      "Ko": "방어·이동·공격 능력 중 해당 능력을 강화하는 효과의 AI 가치를 조정합니다.",
+      "En": "Weights effects that improve the indicated defensive, mobility or offensive stat."
+    },
+    {
+      "Keys": [
+        "InsideBuildingDuringDeployment"
+      ],
+      "Ko": "배치 후보 위치가 건물 안일 때의 평가를 조정합니다.",
+      "En": "Adjusts the deployment score of positions inside buildings."
+    },
+    {
+      "Keys": [
+        "InvisibleTargetValueMult"
+      ],
+      "Ko": "보이지 않는 대상에 부여하는 목표 가치에 곱합니다.",
+      "En": "Multiplier on target value when the target is invisible."
+    },
+    {
+      "Keys": [
+        "OppositeSideDistanceFromOpponentCap"
+      ],
+      "Ko": "적 반대편 위치를 비교할 때 계산에 넣는 거리의 상한입니다.",
+      "En": "Caps the distance contribution when evaluating the side opposite an opponent."
+    },
+    {
+      "Keys": [
+        "PathfindingHiddenFromOpponentsBonus",
+        "PathfindingSafetyCostMult"
+      ],
+      "Ko": "적에게 보이지 않거나 안전한 경로를 찾는 비용 계산에 반영합니다.",
+      "En": "Adjusts route costs for concealment from opponents or path safety."
+    },
+    {
+      "Keys": [
+        "RemoveStunnedMult",
+        "RemoveSuppressionMult",
+        "RestoreMoraleMult"
+      ],
+      "Ko": "기절 제거·제압 해제·사기 회복 중 해당 지원 행동의 평가에 곱합니다.",
+      "En": "Multiplier on the indicated support action to remove stun, relieve suppression or restore morale."
+    },
+    {
+      "Keys": [
+        "SafetyScale",
+        "SafetyPostScale",
+        "SafetyPOW",
+        "SafetyPostPOW"
+      ],
+      "Ko": "AI가 후보 위치의 안전도를 최종 행동 점수에 반영하는 강도 또는 곡선입니다.",
+      "En": "Scales or shapes how position safety contributes to the final behavior score."
+    },
+    {
+      "Keys": [
+        "ScalePositionWithTags"
+      ],
+      "Ko": "위치에 부여된 태그가 AI의 위치 평가에 반영되는 방식을 조정합니다.",
+      "En": "Controls how position tags affect AI scoring of a location."
+    },
+    {
+      "Keys": [
+        "ScoreThresholdWithLimitedUses"
+      ],
+      "Ko": "사용 횟수가 제한된 스킬을 소비할 만큼 가치 있는지 판단하는 기준 점수입니다.",
+      "En": "Minimum score for the AI to spend a limited-use skill."
+    },
+    {
+      "Keys": [
+        "SupplyAmmoGoalThreshold",
+        "SupplyAmmoNoAmmoMult",
+        "SupplyAmmoSpecialWeaponMult",
+        "SupplyAmmoTargetValueMult"
+      ],
+      "Ko": "탄약 보급 대상을 고를 때 보급 필요도·탄약 고갈·특수 무기·대상 가치 중 표시된 요소를 평가합니다.",
+      "En": "Weights the indicated need, empty-ammo state, special weapon or target value when choosing whom to resupply."
+    },
+    {
+      "Keys": [
+        "BuffTargetValueMult"
+      ],
+      "Ko": "강화 효과를 받을 대상의 가치가 지원 행동 점수에 미치는 배율입니다.",
+      "En": "Multiplier on recipient value when scoring a buff."
+    },
+    {
+      "Keys": [
+        "TargetValueArmorScale",
+        "TargetValueDamageScale",
+        "TargetValueMaxThreatSuppressScale",
+        "TargetValueStunScale",
+        "TargetValueSuppressionScale",
+        "TargetValueThreatScale"
+      ],
+      "Ko": "목표를 고를 때 장갑·피해·위협·기절·제압 중 해당 요소의 비중을 바꿉니다.",
+      "En": "Weights the indicated armor, damage, threat, stun or suppression component of target selection."
+    },
+    {
+      "Keys": [
+        "ThreatLevelPOW",
+        "OpportunityLevelPOW",
+        "TileScoreDifferencePow"
+      ],
+      "Ko": "위협·기회·타일 점수 차 중 해당 지표의 평가 곡선을 조절합니다.",
+      "En": "Shapes the indicated threat, opportunity or tile-score difference before comparing candidates."
+    },
+    {
+      "Keys": [
+        "UtilityPOW",
+        "UtilityPostPOW",
+        "UtilityPostScale",
+        "UtilityScale",
+        "UtilityThreshold"
+      ],
+      "Ko": "행동의 효용이 최종 선택 점수에 반영되는 곡선·배율 또는 채택 기준입니다.",
+      "En": "Shapes, scales or thresholds the utility contribution when the AI ranks candidate actions."
+    }
+  ]
+}

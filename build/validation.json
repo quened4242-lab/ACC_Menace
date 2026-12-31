@@ -1,0 +1,112 @@
+﻿{
+    "version":  "0.1.0",
+    "runtimeTested":  false,
+    "release":  {
+                    "checkedAt":  "2026-12-07T23:07:09.7286295+09:00",
+                    "dllSha256":  "D128C8D618DDB81BEE7729878387A36FC20532B26550E14E42AF653FD4DB6675",
+                    "types":  [
+                                  "\u003cModule\u003e",
+                                  "Microsoft.CodeAnalysis.EmbeddedAttribute",
+                                  "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+                                  "CampaignCustomization.Core.FoundationSystem"
+                              ],
+                    "dllCount":  1,
+                    "manifest":  {
+                                     "name":  "AdvancedCampaignCustomization",
+                                     "version":  "0.1.0",
+                                     "description":  "Native new-game campaign customization for MENACE. Development builds include experimental menu features.",
+                                     "depends":  [
+                                                     "Jiangyu \u003e= 1.4.10"
+                                                 ],
+                                     "conflicts":  [
+                                                       "CustomCampaignStart",
+                                                       "AbundantStartingAssets"
+                                                   ],
+                                     "compiledForUnity":  "6000.0.82f1",
+                                     "compiledForJiangyu":  "1.4.12",
+                                     "textureReplacements":  [
+
+                                                             ]
+                                 }
+                },
+    "development":  {
+                        "checkedAt":  "2026-12-07T23:07:44.9887674+09:00",
+                        "dllSha256":  "C9D1E563450E092CCD978E55A27CEFE398B2FECB74800F87F139A33883BCA18E",
+                        "types":  [
+                                      "\u003cModule\u003e",
+                                      "Microsoft.CodeAnalysis.EmbeddedAttribute",
+                                      "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+                                      "CampaignCustomization.UI.BaseMaxAuthorityEditor",
+                                      "CampaignCustomization.UI.CampaignRuleEditor",
+                                      "CampaignCustomization.UI.LoadoutEditor",
+                                      "CampaignCustomization.UI.NativeCampaignSettings",
+                                      "CampaignCustomization.UI.NativeDifficultyPreset",
+                                      "CampaignCustomization.UI.StartingAmountsEditor",
+                                      "CampaignCustomization.UI.StartingIntelligenceEditor",
+                                      "CampaignCustomization.UI.StartingNumberInputs",
+                                      "CampaignCustomization.Patches.NewGameProbe",
+                                      "CampaignCustomization.Loadouts.CatalogItem",
+                                      "CampaignCustomization.Loadouts.ItemMetadata",
+                                      "CampaignCustomization.Loadouts.LeaderMetadata",
+                                      "CampaignCustomization.Loadouts.Metadata",
+                                      "CampaignCustomization.Loadouts.CatalogData",
+                                      "CampaignCustomization.Loadouts.Catalog",
+                                      "CampaignCustomization.Loadouts.CombatModifier",
+                                      "CampaignCustomization.Loadouts.CombatModifiers",
+                                      "CampaignCustomization.Loadouts.ValueMode",
+                                      "CampaignCustomization.Loadouts.LeaderMode",
+                                      "CampaignCustomization.Loadouts.ResourceOption",
+                                      "CampaignCustomization.Loadouts.ItemOptions",
+                                      "CampaignCustomization.Loadouts.LeaderOptions",
+                                      "CampaignCustomization.Loadouts.DifficultyOverrides",
+                                      "CampaignCustomization.Loadouts.StartConfig",
+                                      "CampaignCustomization.Loadouts.CampaignRules",
+                                      "CampaignCustomization.Loadouts.ConfigJson",
+                                      "CampaignCustomization.Loadouts.PresetStore",
+                                      "CampaignCustomization.Loadouts.GameCatalog",
+                                      "CampaignCustomization.Loadouts.ItemGrant",
+                                      "CampaignCustomization.Loadouts.NumericMode",
+                                      "CampaignCustomization.Loadouts.NumericEdit",
+                                      "CampaignCustomization.Loadouts.NumericTarget",
+                                      "CampaignCustomization.Loadouts.NumericRules",
+                                      "CampaignCustomization.Loadouts.Presets",
+                                      "CampaignCustomization.Loadouts.StartDefaults",
+                                      "CampaignCustomization.Loadouts.StartForecast",
+                                      "CampaignCustomization.Loadouts.StartLimits",
+                                      "CampaignCustomization.Loadouts.TemplateFields",
+                                      "CampaignCustomization.Diagnostics.CampaignSettingsProbe",
+                                      "CampaignCustomization.Campaign.BattleRules",
+                                      "CampaignCustomization.Campaign.CampaignNumbers",
+                                      "CampaignCustomization.Campaign.LeaderStartOptions",
+                                      "CampaignCustomization.Campaign.CampaignRuleValues",
+                                      "CampaignCustomization.Campaign.CampaignRuleLaunch",
+                                      "CampaignCustomization.Campaign.CampaignRules",
+                                      "CampaignCustomization.Campaign.AmountMode",
+                                      "CampaignCustomization.Campaign.StartingAmounts",
+                                      "CampaignCustomization.Campaign.StartingLeaders",
+                                      "CampaignCustomization.Campaign.ITemplateAccess",
+                                      "CampaignCustomization.Campaign.Access`1",
+                                      "CampaignCustomization.Campaign.TemplateAccess",
+                                      "CampaignCustomization.Campaign.TemplateSession",
+                                      "CampaignCustomization.Core.FoundationSystem"
+                                  ],
+                        "dllCount":  1,
+                        "manifest":  {
+                                         "name":  "AdvancedCampaignCustomization",
+                                         "version":  "0.1.0",
+                                         "description":  "Native new-game campaign customization for MENACE. Development builds include experimental menu features.",
+                                         "depends":  [
+                                                         "Jiangyu \u003e= 1.4.10"
+                                                     ],
+                                         "conflicts":  [
+                                                           "CustomCampaignStart",
+                                                           "AbundantStartingAssets"
+                                                       ],
+                                         "compiledForUnity":  "6000.0.82f1",
+                                         "compiledForJiangyu":  "1.4.12",
+                                         "textureReplacements":  [
+
+                                                                 ]
+                                     }
+                    }
+}
