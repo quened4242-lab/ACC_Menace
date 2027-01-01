@@ -12,6 +12,16 @@ Requires Jiangyu 1.4.10 or later. ACC configures new campaigns. Editing existing
 
 The source code is in [`code/src`](code/src).
 
+## Credits
+
+Special thanks to **Vader**, creator of **Vader's Menace Enhancements**, for helping ACC in many ways:
+
+- **Inspiration.** Vader's Menace Enhancements was a big inspiration for ACC.
+- **Ideas.** Vader shared feature lists and planning notes, and suggested directions for ACC to explore, such as editing existing saves.
+- **Programming.** Vader shared technical material and explained how MENACE's campaign settings and templates can be patched.
+
+Thank you, Vader!
+
 ## License
 
 ACC's own code and documentation are released under the [MIT License](LICENSE).
