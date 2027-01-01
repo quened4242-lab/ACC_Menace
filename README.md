@@ -14,13 +14,7 @@ The source code is in [`code/src`](code/src).
 
 ## Credits
 
-Special thanks to **Vader**, creator of **Vader's Menace Enhancements**, for helping ACC in many ways:
-
-- **Inspiration.** Vader's Menace Enhancements was a big inspiration for ACC.
-- **Ideas.** Vader shared feature lists and planning notes, and suggested directions for ACC to explore, such as editing existing saves.
-- **Programming.** Vader shared technical material and explained how MENACE's campaign settings and templates can be patched.
-
-Thank you, Vader!
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) - inspiration, ideas and programming help
 
 ## License
 
