@@ -1,7 +1,7 @@
 {
   "name": "AdvancedCampaignCustomization",
   "version": "1.0.0",
-  "description": "Native new-game campaign customization for MENACE. Includes starting assets, presets, campaign and battle rules, and advanced template editing.",
+  "description": "Native new-game campaign customization for MENACE. Includes starting assets, presets, campaign and battle rules, and advanced template editing. Special thanks to Vader (Vader's Menace Enhancements) for inspiration, ideas and programming help.",
   "depends": ["Jiangyu >= 1.4.10"],
   "conflicts": ["AbundantStartingAssets"]
 }

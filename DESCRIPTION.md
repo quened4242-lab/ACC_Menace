@@ -26,6 +26,10 @@ MENACE의 새 게임 화면에서 캠페인의 시작 조건과 진행 규칙을
 
 시작 장비와 차량은 캠페인을 시작할 때 한 번만 지급됩니다. 프리셋을 바꿔도 진행 중인 캠페인에는 영향을 주지 않습니다. 해당 캠페인에 저장된 규칙은 요약에서 읽기 전용으로 확인할 수 있습니다.
 
+### 크레딧
+
+**Vader**에게 특별히 감사드립니다. **Vader's Menace Enhancements**는 이 모드를 만드는 데 큰 영감이 되었습니다. Vader는 기능 아이디어와 기획 자료, 기술 자료를 아낌없이 공유하며 프로그래밍에도 도움을 주었습니다.
+
 ## English
 
 Choose how your MENACE campaign starts and which rules apply as you play, all from the New Game screen. Start with your favorite squad leaders and vehicles, or keep the enemy difficulty you like and change just the supply and deployment limits.
@@ -49,6 +53,10 @@ Choose how your MENACE campaign starts and which rules apply as you play, all fr
 Save all tabs as a preset, pick up your last draft or reuse the settings from your last campaign start. Export a preset as a JSON file to share it. To import one, put the file in the `exports` folder shown in the import panel, reopen **Presets & summary** and select the file to import.
 
 Starting gear and vehicles are granted once, when the campaign begins. Changing a preset leaves ongoing campaigns untouched. You can view the current campaign’s saved rules in the summary, where they are read-only.
+
+### Credits
+
+Special thanks to **Vader**. **Vader's Menace Enhancements** was a big inspiration for this mod, and Vader generously shared feature ideas, planning notes, technical material and programming guidance.
 
 ## Deutsch
 
@@ -74,6 +82,10 @@ Speichere alle Reiter als Vorlage, arbeite am letzten Entwurf weiter oder lade d
 
 Startausrüstung und Fahrzeuge erhältst du einmalig zu Kampagnenbeginn. Änderungen an Vorlagen wirken sich nicht auf laufende Kampagnen aus. Die gespeicherten Regeln der aktuellen Kampagne kannst du in der Übersicht einsehen, aber nicht bearbeiten.
 
+### Danksagung
+
+Besonderer Dank gilt **Vader**. **Vader's Menace Enhancements** war eine große Inspiration für diese Mod. Vader hat großzügig Ideen für Funktionen, Planungsnotizen und technisches Material geteilt und bei der Programmierung geholfen.
+
 ## Français
 
 Définissez les conditions de départ et les règles de votre campagne MENACE depuis l’écran de nouvelle partie. Partez avec vos chefs d’escouade et vos véhicules préférés ou modifiez uniquement les limites de ravitaillement et de déploiement en conservant la difficulté des ennemis.
@@ -97,6 +109,10 @@ Définissez les conditions de départ et les règles de votre campagne MENACE de
 Enregistrez tous les onglets dans un préréglage, reprenez votre dernier brouillon ou rechargez les réglages utilisés au dernier lancement d’une campagne. Pour partager un préréglage, exportez-le au format JSON. Placez les fichiers reçus dans le dossier `exports` indiqué dans la section d’importation, puis rouvrez l’onglet des préréglages pour les importer.
 
 Le matériel et les véhicules de départ ne sont attribués qu’une fois, au début de la campagne. Modifier un préréglage ne change rien aux campagnes en cours. Les règles enregistrées pour la campagne actuelle sont consultables en lecture seule dans le récapitulatif.
+
+### Remerciements
+
+Un grand merci à **Vader**. **Vader's Menace Enhancements** a été une grande source d’inspiration pour ce mod. Vader a généreusement partagé des idées de fonctionnalités, des notes de conception, des ressources techniques et des conseils de programmation.
 
 ## Español
 
@@ -122,6 +138,10 @@ Guarda todas las pestañas en un preajuste, recupera el último borrador o reuti
 
 El equipo y los vehículos iniciales se entregan una sola vez, al empezar la campaña. Cambiar un preajuste no afecta a las campañas en curso. Puedes consultar las reglas guardadas de la campaña actual en el resumen en modo de solo lectura.
 
+### Créditos
+
+Un agradecimiento especial a **Vader**. **Vader's Menace Enhancements** fue una gran inspiración para este mod. Vader compartió generosamente ideas de funciones, notas de planificación, material técnico y orientación de programación.
+
 ## Português (Brasil)
 
 Escolha as condições iniciais e as regras da sua campanha de MENACE na tela de novo jogo. Comece com seus líderes de esquadrão e veículos favoritos ou ajuste apenas os limites de suprimentos e mobilização sem mudar a dificuldade dos inimigos.
@@ -145,6 +165,10 @@ Escolha as condições iniciais e as regras da sua campanha de MENACE na tela de
 Salve todas as abas em uma predefinição, retome o último rascunho ou reutilize os ajustes da última campanha que iniciou. Para compartilhar uma predefinição, exporte um arquivo JSON. Coloque os arquivos recebidos na pasta `exports` indicada na seção de importação e reabra a aba de predefinições para importá-los.
 
 Você recebe os equipamentos e veículos iniciais uma única vez, no começo da campanha. Alterar uma predefinição não afeta as campanhas em andamento. As regras salvas da campanha atual ficam disponíveis para consulta no resumo, em modo somente leitura.
+
+### Créditos
+
+Um agradecimento especial a **Vader**. **Vader's Menace Enhancements** foi uma grande inspiração para este mod. Vader compartilhou generosamente ideias de recursos, notas de planejamento, material técnico e orientações de programação.
 
 ## Polski
 
@@ -170,6 +194,10 @@ Zapisz ustawienia ze wszystkich kart jako jeden zestaw, wróć do ostatniej wers
 
 Początkowe wyposażenie i pojazdy otrzymujesz tylko raz, na początku kampanii. Zmiany w zestawie nie wpływają na trwające kampanie. Zasady zapisane dla bieżącej kampanii są widoczne w podsumowaniu w trybie tylko do odczytu.
 
+### Podziękowania
+
+Szczególne podziękowania dla **Vader**. **Vader's Menace Enhancements** to wielka inspiracja dla tego moda. Dziękujemy też za hojnie udostępnione pomysły na funkcje, notatki projektowe i materiały techniczne oraz za pomoc w programowaniu.
+
 ## Русский
 
 Настройте начальные условия и правила кампании MENACE прямо на экране новой игры. Начните с любимыми командирами отделений и техникой или измените только лимиты снабжения и развёртывания, сохранив привычную сложность противников.
@@ -193,6 +221,10 @@ Początkowe wyposażenie i pojazdy otrzymujesz tylko raz, na początku kampanii.
 Сохраните настройки всех вкладок в одном наборе, вернитесь к последнему черновику или загрузите настройки, с которыми начинали последнюю кампанию. Чтобы поделиться набором, экспортируйте его в файл JSON. Поместите полученный файл в папку `exports`, указанную в разделе импорта, заново откройте вкладку наборов и импортируйте файл.
 
 Начальное снаряжение и техника выдаются один раз в начале кампании. Изменение набора не влияет на уже начатые кампании. Сохранённые правила текущей кампании доступны в сводке только для просмотра.
+
+### Благодарности
+
+Особая благодарность **Vader**. Мод **Vader's Menace Enhancements** стал для нас большим источником вдохновения. Спасибо также за идеи функций, заметки по планированию, технические материалы и помощь с программированием.
 
 ## Українська
 
@@ -218,6 +250,10 @@ Początkowe wyposażenie i pojazdy otrzymujesz tylko raz, na początku kampanii.
 
 Початкове спорядження й техніку ви отримуєте лише раз, на початку кампанії. Зміна набору не впливає на вже розпочаті кампанії. Збережені правила поточної кампанії доступні у зведенні лише для перегляду.
 
+### Подяки
+
+Особлива подяка **Vader**. Мод **Vader's Menace Enhancements** став для нас великим джерелом натхнення. Дякуємо також за ідеї функцій, нотатки з планування, технічні матеріали та допомогу з програмуванням.
+
 ## Türkçe
 
 MENACE seferinizin başlangıç koşullarını ve oyun boyunca geçerli olacak kuralları yeni oyun ekranında belirleyin. Sevdiğiniz manga liderleri ve araçlarla başlayın ya da düşman zorluğunu koruyup yalnızca ikmal ve konuşlandırma sınırlarını değiştirin.
@@ -241,6 +277,10 @@ MENACE seferinizin başlangıç koşullarını ve oyun boyunca geçerli olacak k
 Tüm sekmeleri tek bir ön ayar olarak kaydedin, son taslağınıza dönün veya son sefere başladığınız ayarları yeniden yükleyin. Bir ön ayarı paylaşmak için JSON dosyası olarak dışa aktarın. Aldığınız dosyayı içe aktarma bölümünde gösterilen `exports` klasörüne koyun, ön ayarlar sekmesini yeniden açın ve dosyayı içe aktarın.
 
 Başlangıç teçhizatı ve araçlar yalnızca seferin başında bir kez verilir. Ön ayarlarda yaptığınız değişiklikler devam eden seferleri etkilemez. Mevcut seferin kayıtlı kurallarını özet sekmesinde salt okunur olarak görüntüleyebilirsiniz.
+
+### Teşekkürler
+
+**Vader** adlı mod yapımcısına özel teşekkürler. **Vader's Menace Enhancements** bu mod için büyük bir ilham kaynağı oldu. Vader özellik fikirlerini, planlama notlarını ve teknik materyalleri cömertçe paylaştı, programlama konusunda da yol gösterdi.
 
 ## 日本語
 
@@ -266,6 +306,10 @@ MENACEのニューゲーム画面で、キャンペーンの初期条件やプ�
 
 初期装備と車両の支給はキャンペーン開始時の1回だけです。プリセットを変更しても進行中のキャンペーンには影響しません。現在のキャンペーンに保存されたルールは概要タブで閲覧できますが、編集はできません。
 
+### クレジット
+
+**Vader** 氏に心より感謝します。**Vader's Menace Enhancements** は、このMODを制作するうえで大きなインスピレーションになりました。Vader 氏は機能のアイデア、企画メモ、技術資料を惜しみなく共有し、プログラミングの面でも助けてくれました。
+
 ## 简体中文
 
 在 MENACE 的新游戏界面，你可以决定战役的初始条件和后续规则。带上喜欢的小队指挥官和载具出发，或是保留原有的敌人难度，只调整补给和部署上限。
@@ -290,6 +334,10 @@ MENACEのニューゲーム画面で、キャンペーンの初期条件やプ�
 
 初始装备和载具只在战役开始时发放一次。修改预设不会影响正在进行的战役。当前战役已保存的规则可在摘要中查看，仅供阅读。
 
+### 致谢
+
+特别感谢 **Vader**。**Vader's Menace Enhancements** 是本模组的重要灵感来源。Vader 慷慨分享了功能创意、规划笔记和技术资料，并在编程方面提供了帮助。
+
 ## 繁體中文
 
 在 MENACE 的新遊戲畫面，你可以決定戰役的起始條件和後續規則。帶著喜歡的小隊指揮官和載具出發，或是保留原本的敵人難度，只調整補給和部署上限。
@@ -313,3 +361,7 @@ MENACEのニューゲーム画面で、キャンペーンの初期条件やプ�
 你可以將所有分頁的設定儲存為一組預設，也可以載入上次的草稿或上一次開始戰役時的設定。分享預設時，請將它匯出為 JSON 檔案。收到別人分享的檔案後，將它放入匯入區域顯示的 `exports` 資料夾，重新開啟預設分頁即可匯入。
 
 初始裝備與載具只在戰役開始時發放一次。修改預設不會影響進行中的戰役。目前戰役已儲存的規則可在摘要中檢視，無法在此編輯。
+
+### 致謝
+
+特別感謝 **Vader**。**Vader's Menace Enhancements** 是本模組的重要靈感來源。Vader 慷慨分享了功能創意、規劃筆記和技術資料，並在程式設計方面提供了協助。
