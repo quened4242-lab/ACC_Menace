@@ -28,7 +28,7 @@ MENACE의 새 게임 화면에서 캠페인의 시작 조건과 진행 규칙을
 
 ### 크레딧
 
-**Vader**에게 특별히 감사드립니다. **Vader's Menace Enhancements**는 이 모드를 만드는 데 큰 영감이 되었습니다. Vader는 기능 아이디어와 기획 자료, 기술 자료를 아낌없이 공유하며 프로그래밍에도 도움을 주었습니다.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — 영감, 아이디어, 프로그래밍 도움
 
 ## English
 
@@ -56,7 +56,7 @@ Starting gear and vehicles are granted once, when the campaign begins. Changing 
 
 ### Credits
 
-Special thanks to **Vader**. **Vader's Menace Enhancements** was a big inspiration for this mod, and Vader generously shared feature ideas, planning notes, technical material and programming guidance.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Inspiration, ideas and programming help
 
 ## Deutsch
 
@@ -84,7 +84,7 @@ Startausrüstung und Fahrzeuge erhältst du einmalig zu Kampagnenbeginn. Änderu
 
 ### Danksagung
 
-Besonderer Dank gilt **Vader**. **Vader's Menace Enhancements** war eine große Inspiration für diese Mod. Vader hat großzügig Ideen für Funktionen, Planungsnotizen und technisches Material geteilt und bei der Programmierung geholfen.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Inspiration, Ideen und Hilfe beim Programmieren
 
 ## Français
 
@@ -112,7 +112,7 @@ Le matériel et les véhicules de départ ne sont attribués qu’une fois, au d
 
 ### Remerciements
 
-Un grand merci à **Vader**. **Vader's Menace Enhancements** a été une grande source d’inspiration pour ce mod. Vader a généreusement partagé des idées de fonctionnalités, des notes de conception, des ressources techniques et des conseils de programmation.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Inspiration, idées et aide à la programmation
 
 ## Español
 
@@ -140,7 +140,7 @@ El equipo y los vehículos iniciales se entregan una sola vez, al empezar la cam
 
 ### Créditos
 
-Un agradecimiento especial a **Vader**. **Vader's Menace Enhancements** fue una gran inspiración para este mod. Vader compartió generosamente ideas de funciones, notas de planificación, material técnico y orientación de programación.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Inspiración, ideas y ayuda con la programación
 
 ## Português (Brasil)
 
@@ -168,7 +168,7 @@ Você recebe os equipamentos e veículos iniciais uma única vez, no começo da 
 
 ### Créditos
 
-Um agradecimento especial a **Vader**. **Vader's Menace Enhancements** foi uma grande inspiração para este mod. Vader compartilhou generosamente ideias de recursos, notas de planejamento, material técnico e orientações de programação.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Inspiração, ideias e ajuda com a programação
 
 ## Polski
 
@@ -196,7 +196,7 @@ Początkowe wyposażenie i pojazdy otrzymujesz tylko raz, na początku kampanii.
 
 ### Podziękowania
 
-Szczególne podziękowania dla **Vader**. **Vader's Menace Enhancements** to wielka inspiracja dla tego moda. Dziękujemy też za hojnie udostępnione pomysły na funkcje, notatki projektowe i materiały techniczne oraz za pomoc w programowaniu.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Inspiracja, pomysły i pomoc w programowaniu
 
 ## Русский
 
@@ -224,7 +224,7 @@ Szczególne podziękowania dla **Vader**. **Vader's Menace Enhancements** to wie
 
 ### Благодарности
 
-Особая благодарность **Vader**. Мод **Vader's Menace Enhancements** стал для нас большим источником вдохновения. Спасибо также за идеи функций, заметки по планированию, технические материалы и помощь с программированием.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Вдохновение, идеи и помощь с программированием
 
 ## Українська
 
@@ -252,7 +252,7 @@ Szczególne podziękowania dla **Vader**. **Vader's Menace Enhancements** to wie
 
 ### Подяки
 
-Особлива подяка **Vader**. Мод **Vader's Menace Enhancements** став для нас великим джерелом натхнення. Дякуємо також за ідеї функцій, нотатки з планування, технічні матеріали та допомогу з програмуванням.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — Натхнення, ідеї та допомога з програмуванням
 
 ## Türkçe
 
@@ -280,7 +280,7 @@ Başlangıç teçhizatı ve araçlar yalnızca seferin başında bir kez verilir
 
 ### Teşekkürler
 
-**Vader** adlı mod yapımcısına özel teşekkürler. **Vader's Menace Enhancements** bu mod için büyük bir ilham kaynağı oldu. Vader özellik fikirlerini, planlama notlarını ve teknik materyalleri cömertçe paylaştı, programlama konusunda da yol gösterdi.
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — İlham, fikirler ve programlama desteği
 
 ## 日本語
 
@@ -308,7 +308,7 @@ MENACEのニューゲーム画面で、キャンペーンの初期条件やプ�
 
 ### クレジット
 
-**Vader** 氏に心より感謝します。**Vader's Menace Enhancements** は、このMODを制作するうえで大きなインスピレーションになりました。Vader 氏は機能のアイデア、企画メモ、技術資料を惜しみなく共有し、プログラミングの面でも助けてくれました。
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — 着想、アイデア、プログラミングの協力
 
 ## 简体中文
 
@@ -336,7 +336,7 @@ MENACEのニューゲーム画面で、キャンペーンの初期条件やプ�
 
 ### 致谢
 
-特别感谢 **Vader**。**Vader's Menace Enhancements** 是本模组的重要灵感来源。Vader 慷慨分享了功能创意、规划笔记和技术资料，并在编程方面提供了帮助。
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — 灵感、创意与编程协助
 
 ## 繁體中文
 
@@ -364,4 +364,4 @@ MENACEのニューゲーム画面で、キャンペーンの初期条件やプ�
 
 ### 致謝
 
-特別感謝 **Vader**。**Vader's Menace Enhancements** 是本模組的重要靈感來源。Vader 慷慨分享了功能創意、規劃筆記和技術資料，並在程式設計方面提供了協助。
+- **Vader** ([Vader's Menace Enhancements](https://www.moddb.com/mods/vaders-menace-enhancements)) — 靈感、創意與程式設計協助
